@@ -7,12 +7,12 @@ I research what users need, design for it, and test that it works.
 💼 **LinkedIn:** https://www.linkedin.com/in/mbvargasr
 
 ## About this site
-Hand-built with HTML, CSS and JavaScript, no page builder — self-hosted
+Hand-built with HTML, CSS and JavaScript, no page builder - self-hosted
 fonts, custom scroll and hover interactions, fully responsive.
 Hosted on GitHub Pages.
 
 ## Selected work
-- **audibene** — experimentation programme (CRO · A/B testing)
-- **Konica Minolta** — conversion-based homepage redesign (behavioural audit)
-- **La Sirena** — e-commerce conversion redesign (UX research)
-- **Sharify** — self-initiated product redesign
+- **audibene** - experimentation programme (CRO · A/B testing)
+- **Konica Minolta** - conversion-based homepage redesign (behavioural audit)
+- **La Sirena** - e-commerce conversion redesign (UX research)
+- **Sharify** - self-initiated product redesign
