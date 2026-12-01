@@ -13,7 +13,7 @@ fonts, custom scroll and hover interactions, fully responsive.
 Hosted on GitHub Pages.
 
 ## Selected work
-- **audibene** - experimentation programme (CRO · A/B testing)
-- **Konica Minolta** - conversion-based homepage redesign (behavioural audit)
-- **La Sirena** - e-commerce conversion redesign (UX research)
-- **Sharify** - self-initiated product redesign
+- **audibene** | experimentation programme (CRO · A/B testing)
+- **Konica Minolta** | conversion-based homepage redesign (behavioural audit)
+- **La Sirena** | e-commerce conversion redesign (UX research)
+- **Sharify** | self-initiated product redesign
