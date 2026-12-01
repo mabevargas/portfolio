@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>audibene — Experimentation programme — Mabe Vargas</title>
+  <meta name="description" content="A high-velocity CRO testing programme at audibene: hypothesis, variant design, execution and analysis." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a href="index.html" class="brand">Mabe</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <div class="links">
+      <a href="work.html" class="active">Work</a>
+      <a href="about.html">About Me</a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Let's%20connect">Contact</a>
+      <div class="lang"><a href="#">ES</a><span class="sep">|</span><a href="#" aria-current="true">EN</a></div>
+    </div>
+  </nav>
+
+  <main class="wrap page case" data-brand="audibene">
+    <h1 class="case__title">audibene</h1>
+    <div class="case__head">
+      <div>
+        <p class="case__sub">Experimentation programme</p>
+        <p class="case__kicker">CRO · A/B testing · 2–4 week cycles</p>
+        <p class="case__quote">A high-velocity testing programme where I owned the full loop — from hypothesis to variant design to reading the result. Including the tests that didn't work, because those are usually where the good stuff hides.</p>
+      </div>
+      <div class="case__meta">
+        <span><b>Role</b><br>CRO / Experimentation — hypothesis, design, execution &amp; analysis</span>
+        <span><b>Context</b><br>In-house display team, lead-generation landing pages</span>
+        <span><b>Tools</b><br>Optimizely · Mouseflow · Figma</span>
+        <span><b>Markets</b><br>France &amp; Germany · 2021–2023</span>
+      </div>
+    </div>
+  </main>
+
+  <section class="case__stats">
+    <div class="case__stats-inner">
+      <div class="case__stat"><div class="n" style="color:var(--audibene)">+8%</div><div class="l">CR1 · reached questionnaire</div></div>
+      <div class="case__stat"><div class="n" style="color:var(--audibene)">+10%</div><div class="l">CR2 · completed → lead</div></div>
+      <div class="case__stat"><div class="n" style="color:var(--audibene)">+20%</div><div class="l">appointments (CR3)</div></div>
+    </div>
+  </section>
+
+  <main class="wrap case" data-brand="audibene">
+    <div class="case__body">
+      <h2>A bit of context</h2>
+      <p>audibene's acquisition funnel ran on lead-generation landing pages across several European markets. I worked on the display side: constantly testing these pages to lift conversion, shipping a new experiment roughly every 2–4 weeks.</p>
+      <p>What made it interesting was the audience. Most first-time visitors were older users who didn't know the brand and arrived cold from display ads. My job was to earn enough trust to turn them into a lead — without disturbing the parts of the funnel further down that were already doing their job.</p>
+      <p>Three conversion points defined the funnel:</p>
+      <ul>
+        <li><strong>CR1</strong> — the visitor reaches the questionnaire</li>
+        <li><strong>CR2</strong> — the questionnaire is completed: the user shares their data and becomes a lead</li>
+        <li><strong>CR3</strong> — the sales team books an appointment (and eventually a sale)</li>
+      </ul>
+      <p>My tests impacted <strong>CR1 and CR2</strong> directly — getting users to the questionnaire and turning them into leads. CR3 was owned by the sales team downstream. The discipline of the programme lived in that balance: push CR1 and CR2, but never in a way that lowered the quality of the leads passed to sales. More leads but worse appointments wasn't a win, and we treated it that way.</p>
+
+      <h2>Experiment 1 — Social proof, and a failure I'm glad I ran</h2>
+      <p><strong>Hypothesis:</strong> If we add more social proof across the landing page, first-time visitors will trust it more and feel readier to share their data — lifting CR1 (reaching the questionnaire) and CR2 (completing it as a lead).</p>
+      <p>I kept the additions subtle and close to the original layout, so I wouldn't risk CR1 or CR2: view counts, share numbers, a Q&amp;A section with likes, and star-rated user reviews.</p>
+      <div class="two-up"><div class="imgph">Original — screenshot</div><div class="imgph">Variation — screenshot</div></div>
+      <p><strong>It underperformed</strong> — CR1 around −9%, questionnaire entries around −10%. I'd deliberately stopped the test before significance to protect the funnel, so I treated these as directional, not conclusive.</p>
+      <p>But the segment data is where it got genuinely interesting. Scroll-depth showed the <strong>last CTA rise +52% on desktop</strong>, while Success Page reachability stayed basically flat. Put those together and the diagnosis was hard to miss: <strong>the trust elements were simply too far down the page.</strong> The people who reached them engaged more — most people just never got that far. So instead of a dead end, I came away with a sharper question to ask next.</p>
+
+      <h2>Experiment 2 — Trust and readability, this time up top</h2>
+      <p><strong>Hypothesis:</strong> If I move the trust and readability improvements above the fold, more users will sign up with a clearer grasp of the benefits — lifting both CR1 and CR2.</p>
+      <p>This one built directly on what the first test taught me. A high-contrast test, focused above the fold: a shorter logo-header to make room for more information, reworked header copy, USP tick-marks up top, trust icons below the main image, and before/after imagery — all kept visually close to the original so nothing felt jarring.</p>
+      <div class="two-up"><div class="imgph">Original — screenshot</div><div class="imgph">Variation — screenshot</div></div>
+      <p><strong>Results (92% significance):</strong> CR1 <strong>+8%</strong>, CR2 <strong>+10%</strong>. Appointments — CR3, owned by the sales team — rose <strong>+20%</strong>, a downstream effect of the higher-quality leads the variation produced. Questionnaire entries came in at −4%, but the content right above the questionnaire was noticeably higher-quality, so people understood the action better. That reads to me as higher-intent entries, not a loss.</p>
+      <p><strong>A call worth explaining:</strong> I rolled this out at 92% significance instead of holding out for 95%. CR1, CR2, appointments and reachability were all pointing the same way, my daily checks showed no funnel damage, and the traffic I'd burn waiting outweighed the small risk of moving. So I moved.</p>
+
+      <h2>What the programme really shows</h2>
+      <p>Two experiments, one way of working. The first lost on its headline number but handed me the insight that made the second one land. The second delivered a compounding win across CR1, CR2 and appointments — precisely because it used what the failure taught. That loop — form a hypothesis, design it, ship it, read it honestly, do it again, every 2–4 weeks — is the whole thing.</p>
+    </div>
+
+    <details class="accordion">
+      <summary>Curious about the full process? <span class="plus">+</span></summary>
+      <div class="accordion__inner case__body">
+        <h3>How I approached each experiment</h3>
+        <p>I started every test from the same five questions, before touching a single pixel: where the traffic was coming from, how much traffic the page got (and so how long I'd need for significance), whether there were channel- or country-specific goals in play, what the ads driving the page actually looked like, and the behavioural context and audience segmentation behind the hypothesis. Answering those first kept me from testing on gut feeling.</p>
+        <h3>Experiment 1 — reading it properly</h3>
+        <p>The variation leaned on user-generated content as social proof: view counts, share numbers, a Q&amp;A block with likes, and star-rated reviews — all kept deliberately quiet so they wouldn't disturb CR1 or CR2.</p>
+        <p>When the headline numbers came back negative, the easy read would've been "social proof doesn't work here." The segment data told a different story. On desktop, interactions with the last CTA jumped +52%, and Success Page reachability held roughly flat (−3.5%). That combination is the whole point: the people who actually reached the new elements were converting with higher intent. The elements weren't the problem — where they sat on the page was. Most users never scrolled far enough to meet them.</p>
+        <p>For context, earlier UGC attempts on this template had lost around 20% of CR1. This one lost 9% — same direction, smaller loss, and this time I knew exactly why. That's what turned a negative test into a signal worth building on.</p>
+        <h3>Experiment 2 — putting the lesson to work</h3>
+        <p>Everything moved up. The trust and social-proof signals that had been buried went above the fold: USP tick-marks, trust icons under the main image, and reworked header copy that trimmed the logo area to fit more into the first screen. Before/after imagery carried the benefit visually.</p>
+        <p>A mid-test check-in let me watch the trend day by day: right from the start the variation showed +6% CR1 and +8% CR2, CR2 stayed positive throughout on the back of consistently higher reachability, and Mouseflow confirmed engagement, scroll depth and visit time were all up on the variation. Optimizely's significance reading was my barometer for whether I still needed more data.</p>
+        <p>The rollout itself: brief to global marketing, present at the Monday kick-off, then notify the country Slack channels.</p>
+        <h3>What I'd test next</h3>
+        <p>The follow-up was already sitting in the data: push that higher-quality entry-point messaging further, and bring the questionnaire's own copy, loaders and design into the same trust language — all aimed at getting fewer people to drop off on the way to the Success Page.</p>
+      </div>
+    </details>
+
+    <a class="next-case" href="konica-minolta.html" style="background:var(--konica)">
+      <span><span class="nc-label">Next case study</span><span class="nc-title">Conversion-based homepage redesign →</span></span>
+      <img src="assets/konica-white.png" alt="Konica Minolta">
+    </a>
+  </main>
+
+  <footer class="connect" id="connect">
+    <div class="hand">Let's connect!</div>
+    <p>Get in touch for opportunities or just to say hi :)</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/mbvargasr" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05C20.4 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21H9z"/></svg></a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Let's%20connect" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

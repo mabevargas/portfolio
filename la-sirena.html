@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Sirena — E-commerce conversion redesign — Mabe Vargas</title>
+  <meta name="description" content="E-commerce conversion redesign for La Sirena: research, IA and a redesign that took task success from 63% to 100%." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a href="index.html" class="brand">Mabe</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <div class="links">
+      <a href="work.html" class="active">Work</a>
+      <a href="about.html">About Me</a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Let's%20connect">Contact</a>
+      <div class="lang"><a href="#">ES</a><span class="sep">|</span><a href="#" aria-current="true">EN</a></div>
+    </div>
+  </nav>
+
+  <main class="wrap page case" data-brand="lasirena">
+    <h1 class="case__title">La Sirena</h1>
+    <div class="case__head">
+      <div>
+        <p class="case__sub">E-commerce conversion redesign</p>
+        <p class="case__kicker">UX research · conversion · client project</p>
+        <p class="case__quote">A Spanish frozen-food retailer with 30+ years and strong offline recognition — but a mobile experience that lost people before they reached checkout.</p>
+      </div>
+      <div class="case__meta">
+        <span><b>Role</b><br>User research, competitive analysis, IA, prototyping, usability &amp; A/B testing</span>
+        <span><b>Context</b><br>Client project (final bootcamp project, pro bono) · team of 4</span>
+        <span><b>Tools</b><br>Figma · Optimal Workshop · Trello</span>
+        <span><b>Timeline</b><br>9 days</span>
+      </div>
+    </div>
+  </main>
+
+  <section class="case__stats">
+    <div class="case__stats-inner">
+      <div class="case__stat"><div class="n" style="color:var(--lasirena)"><span class="strike" style="opacity:.6;text-decoration-thickness:3px">63%</span>&nbsp;100%</div><div class="l">task success on the target flows</div></div>
+      <div class="case__stat"><div class="n" style="color:var(--lasirena)">85%</div><div class="l">preferred the redesign</div></div>
+    </div>
+  </section>
+
+  <main class="wrap case" data-brand="lasirena">
+    <div class="case__body">
+      <h2>A bit of context</h2>
+      <p>La Sirena is a Spanish frozen-food chain with more than 30 years behind it and a loyal in-store base — mostly women 55+. The brand was strong offline, but its mobile site was quietly working against that: people came to buy and left without finishing.</p>
+      <p>My team and I took this on as our final bootcamp project. We worked pro bono, directly with the brand, with real research and real data — La Sirena later used our work as a reference for their own improvements.</p>
+
+      <h2>What the research told us</h2>
+      <p>We ran a quantitative survey (100 respondents) and qualitative interviews, and two things stood out. First, a lot of people didn't even know La Sirena sold online — the option existed but wasn't in their mental model of the brand. Second, the ones who did try hit a confusing flow: filtering that didn't help them narrow down, and a checkout that asked for things in an order that didn't match how they shopped.</p>
+      <p>A competitive teardown and a market-positioning chart placed La Sirena against online-first rivals, and confirmed the gap was experience, not range — they had plenty to sell, the site just made it hard to buy.</p>
+
+      <h2>What I did</h2>
+      <p>From the research I wrote a clear problem statement and a hypothesis, rebuilt the information architecture, and moved into a mid-fi → hi-fi prototype focused on the flows that were actually breaking: product filtering, sorting, and the path from cart to checkout. I kept the redesign close enough to the existing brand that it would feel like La Sirena, just easier.</p>
+      <div class="two-up"><div class="imgph">Home &amp; menu — before / after</div><div class="imgph">Product page &amp; filters — redesign</div></div>
+
+      <h2>The result</h2>
+      <p>In moderated usability testing, task-completion on the target flows went from <strong>63% to 100%</strong> success. A desirability test showed <strong>85% of participants preferred the redesign</strong>. We handed everything to La Sirena as a reference for their own site work.</p>
+    </div>
+
+    <details class="accordion">
+      <summary>Curious about the full process? <span class="plus">+</span></summary>
+      <div class="accordion__inner case__body">
+        <h3>How we approached it</h3>
+        <p>We gave ourselves a structure before touching Figma: understand the market, understand the user, define the problem precisely, then design against it — and test everything we could in nine days.</p>
+        <h3>The research, in more detail</h3>
+        <p>The quantitative survey (100 people) surfaced the first surprise: a large share of respondents didn't consider buying online at all — they were happy going to the store. That reframed the challenge. It wasn't only "make the site easier"; it was "make online feel like a natural extension of a brand people already trusted offline."</p>
+        <p>The qualitative interviews went deeper with people who knew La Sirena. The pains clustered clearly: the landing page tried to say too much at once, filtering and search were thin, nutritional information was hidden, and the delivery step showed up after the cart in a way that confused people and made them abandon. From those interviews we built Carmen — a single mother of two who lives the digital world — as the persona to carry the rest of the decisions.</p>
+        <h3>Designing against the problem</h3>
+        <p>I mapped Carmen's current journey to see exactly where the experience dropped, then focused the redesign on a "must-have" list drawn from the research: a simplified landing page, real filtering and search, nutritional facts on the product page, clearer transitions and button states, and a personalised account area. La Sirena had visual elements but no consistent style guide, so we built one to keep the redesign coherent across devices.</p>
+        <h3>Testing</h3>
+        <p>We prototyped low-fi, then mid-fi, and ran a usability test where participants completed the same journey on the current site versus the new one. On the existing site, task success sat around 63% with an average completion time of about seven minutes, and people described it as disorganised and overwhelming. On the redesign, success reached 100%, and testers called it organised and intuitive — one specific insight was that scheduling delivery made much more sense placed after checkout rather than interrupting the cart.</p>
+        <h3>What I'd do next</h3>
+        <p>The next step would be A/B testing individual changes on the live site to isolate which ones moved conversion most — and adding reviews, comments and testimonials, which kept coming up in research as things users wanted before buying.</p>
+      </div>
+    </details>
+
+    <a class="next-case" href="sharify.html" style="background:var(--sharify)">
+      <span><span class="nc-label">Next case study</span><span class="nc-title">Product redesign →</span></span>
+      <img src="assets/sharify-white.png" alt="Sharify">
+    </a>
+  </main>
+
+  <footer class="connect" id="connect">
+    <div class="hand">Let's connect!</div>
+    <p>Get in touch for opportunities or just to say hi :)</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/mbvargasr" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05C20.4 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21H9z"/></svg></a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Let's%20connect" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
