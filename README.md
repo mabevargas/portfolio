@@ -3,9 +3,8 @@
 Product & experience design · user research · experimentation.
 I research what users need, design for it, and test that it works.
 
-🔗 **Live site:** https://mbvargasr.github.io/portfolio
+🔗 **Live site:** https://mabevargas.github.io/portfolio
 💼 **LinkedIn:** https://www.linkedin.com/in/mbvargasr
-✉️ **Email:** mbvargasr@gmail.com
 
 ## About this site
 Hand-built with HTML, CSS and JavaScript, no page builder — self-hosted
