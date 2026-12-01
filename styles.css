@@ -6,7 +6,13 @@
    Archivo (titles) · Hand = Homemade Apple, stand-in for Figma Hand (handwritten) · Inter (copy).
    To use Figma Hand later: replace fonts/HomemadeApple.ttf with the Figma Hand file, same name. */
 @font-face{font-family:"Archivo";src:url("fonts/Archivo.ttf") format("truetype");font-weight:100 900;font-display:swap;}
-@font-face{font-family:"Hand";src:url("fonts/HomemadeApple.ttf") format("truetype");font-weight:400 700;font-display:swap;}
+/* Handwritten = Figma Hand. Upload fonts/FigmaHand-Regular.ttf (or .otf) and it's used automatically;
+   Homemade Apple stays as a fallback if the Figma Hand file isn't found. */
+@font-face{font-family:"Hand";
+  src:url("fonts/FigmaHand-Regular.ttf") format("truetype"),
+      url("fonts/FigmaHand-Regular.otf") format("opentype"),
+      url("fonts/HomemadeApple.ttf") format("truetype");
+  font-weight:400 700;font-display:swap;}
 @font-face{font-family:"Inter";src:url("fonts/Inter.ttf") format("truetype");font-weight:100 900;font-display:swap;}
 
 :root{
@@ -20,6 +26,8 @@
   /* 12-col grid system: 180 page margin, 20 gutter (caps at 180 ≥1440px, scales below) */
   --margin:clamp(22px,12.5vw,180px);
   --gutter:var(--margin);
+  /* navbar sits OUTSIDE the 12-col grid — smaller gutter so brand + language graze just outside it */
+  --nav-pad:clamp(22px,6.5vw,90px);
 }
 *{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
@@ -31,7 +39,9 @@ img{max-width:100%;display:block;}
 .wrap{margin:0 auto;padding-inline:var(--margin);}
 
 /* ---------- NAVBAR ---------- */
-.nav{display:flex;align-items:center;padding:26px var(--margin);margin:0 auto;gap:40px;position:relative;}
+.nav{display:flex;align-items:center;padding:22px var(--nav-pad);margin:0 auto;gap:40px;
+  position:sticky;top:0;z-index:50;background:#fff;transition:box-shadow .3s ease;}
+.nav.scrolled{box-shadow:0 2px 18px -10px rgba(0,0,0,.35);}
 .nav .brand{font-family:"Hand",cursive;font-weight:700;font-size:36px;}
 .nav .links{display:flex;gap:48px;align-items:center;flex:1;}
 .nav .links>a{font-size:17px;font-weight:400;transition:opacity .2s;}
@@ -87,7 +97,7 @@ img{max-width:100%;display:block;}
 .tile[data-brand="konica"]{--tile-color:var(--konica);}
 .tile[data-brand="lasirena"]{--tile-color:var(--lasirena);}
 .tile[data-brand="sharify"]{--tile-color:var(--sharify);}
-.tile__logo{position:relative;width:54%;max-width:280px;height:clamp(40px,5vw,68px);display:flex;align-items:center;justify-content:center;}
+.tile__logo{position:relative;width:66%;max-width:360px;height:clamp(54px,7vw,100px);display:flex;align-items:center;justify-content:center;}
 .tile__logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .4s ease;}
 .tile__logo .logo-hover{opacity:0;}
 .tile__body{display:flex;flex-direction:column;gap:7px;}
@@ -186,6 +196,7 @@ img{max-width:100%;display:block;}
 
 /* ---------- RESPONSIVE ---------- */
 @media (max-width:860px){
+  .nav{padding-inline:var(--margin);}  /* on mobile, align nav with content (no 12-col grid to sit outside of) */
   .nav .links{display:none;}
   .nav-toggle{display:block;}
   .nav.open .links{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:#fff;padding:22px var(--margin) 28px;gap:20px;box-shadow:0 18px 30px -22px rgba(0,0,0,.3);z-index:20;align-items:flex-start;}

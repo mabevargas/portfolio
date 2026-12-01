@@ -11,6 +11,13 @@
     });
   }
 
+  // Subtle shadow under the sticky navbar once the page is scrolled
+  if(nav){
+    var onScroll=function(){nav.classList.toggle('scrolled',window.scrollY>8);};
+    onScroll();
+    window.addEventListener('scroll',onScroll,{passive:true});
+  }
+
   // Toolkit on touch / no-hover: highlight each category while its chips pass through
   // the viewport, revert to grey when scrolled away (desktop uses hover instead).
   if(!window.matchMedia('(hover:hover)').matches && 'IntersectionObserver' in window){
