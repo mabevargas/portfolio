@@ -76,12 +76,14 @@ img{max-width:100%;display:block;}
 
 /* ---------- STATS BAND ---------- */
 .stats{background:var(--grey-band);margin-top:clamp(8px,2vw,20px);}
-.stats__inner{margin:0 auto;padding:clamp(26px,4vw,44px) var(--margin);}
-.stats__intro{font-family:"Inter",sans-serif;font-size:clamp(13px,1.3vw,15px);color:#8a8a92;margin:0 0 clamp(18px,2.6vw,30px);text-align:center;}
+.stats__inner{margin:0 auto;padding:clamp(14px,2.2vw,24px) var(--margin);}
+.stats__intro{font-family:"Inter",sans-serif;font-size:clamp(13px,1.3vw,15px);color:#8a8a92;margin:0 0 clamp(12px,1.6vw,18px);text-align:center;}
 .stats__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,4vw,48px);text-align:center;}
-.stat{display:block;color:inherit;border-radius:12px;padding:10px 8px;transition:background-color .25s ease,transform .25s ease;cursor:pointer;}
-@media (hover:hover){.stat:hover{background:rgba(0,0,0,.04);transform:translateY(-2px);}}
+.stat{display:block;color:inherit;border-radius:12px;padding:8px;cursor:pointer;}
 .stat:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+.stat__arrow{display:inline-block;transition:transform .2s ease;}
+@media (hover:hover){.stat:hover .stat__arrow{transform:translateX(3px);}}
+.stat .method{font-family:"Inter",sans-serif;font-size:clamp(11px,1.2vw,13px);color:#a3a3ab;margin-top:3px;}
 .stat .num{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(38px,5.6vw,70px);line-height:1;white-space:nowrap;}
 .stat .num .strike{text-decoration:line-through;text-decoration-thickness:3px;opacity:.7;margin-right:8px;}
 .stat .label{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(14px,1.5vw,17px);margin-top:6px;}
@@ -89,8 +91,8 @@ img{max-width:100%;display:block;}
 
 /* ---------- SECTIONS ---------- */
 .section{padding-block:clamp(48px,7vw,92px) clamp(20px,4vw,36px);}
-.section__title{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(46px,7vw,86px);line-height:1;margin:0 0 clamp(26px,4vw,44px);}
-.section__lead{font-size:clamp(15px,1.4vw,18px);color:#3a3a42;max-width:60ch;margin:0 0 clamp(26px,4vw,40px);}
+.section__title{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(46px,7vw,86px);line-height:1;margin:0 0 clamp(13px,2vw,22px);}
+.section__lead{font-size:16px;color:#3a3a42;max-width:none;margin:0 0 clamp(26px,4vw,40px);}
 
 /* ---------- WORK GRID + TILES ---------- */
 .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.4vw,28px);}
