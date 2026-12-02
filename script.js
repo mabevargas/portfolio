@@ -57,6 +57,21 @@
     }
   }
 
+  // Results metrics → scroll the matching tile to the centre of the screen.
+  // Done in JS (no hash change) so the tile never receives the browser's focus ring,
+  // which on mobile stuck a blue outline on the tile after the jump.
+  Array.prototype.slice.call(document.querySelectorAll('.stat[href^="#"]')).forEach(function(a){
+    a.addEventListener('click',function(e){
+      var t=document.getElementById(a.getAttribute('href').slice(1));
+      if(!t) return;
+      e.preventDefault();
+      var r=t.getBoundingClientRect();
+      var y=window.scrollY+r.top-(window.innerHeight-r.height)/2;
+      var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+      window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});
+    });
+  });
+
   // Case pages: estimated reading time (~200 words/min) from the main body copy.
   // Excludes the optional "full process" accordion so the figure matches the default read.
   var rt=document.querySelector('[data-readtime]');

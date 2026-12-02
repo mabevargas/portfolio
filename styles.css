@@ -83,11 +83,10 @@ img{max-width:100%;display:block;}
 .stat:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
 .stat__arrow{display:inline-block;transition:transform .2s ease;}
 @media (hover:hover){.stat:hover .stat__arrow{transform:translateX(3px);}}
-.stat .method{font-family:"Inter",sans-serif;font-size:clamp(11px,1.2vw,13px);color:#a3a3ab;margin-top:3px;}
 .stat .num{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(38px,5.6vw,70px);line-height:1;white-space:nowrap;}
 .stat .num .strike{text-decoration:line-through;text-decoration-thickness:3px;opacity:.7;margin-right:8px;}
 .stat .label{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(14px,1.5vw,17px);margin-top:6px;}
-.stat .client{font-family:"Inter",sans-serif;font-size:14px;color:#6a6a72;margin-top:2px;}
+.stat .client{font-family:"Inter",sans-serif;font-size:14px;color:#8a8a92;margin-top:2px;}
 
 /* ---------- SECTIONS ---------- */
 .section{padding-block:clamp(48px,7vw,92px) clamp(20px,4vw,36px);}
@@ -96,7 +95,7 @@ img{max-width:100%;display:block;}
 
 /* ---------- WORK GRID + TILES ---------- */
 .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.4vw,28px);}
-.work-grid .tile{scroll-margin-top:100px;}  /* so the sticky nav doesn't cover a tile scrolled to from a metric */
+.work-grid .tile{scroll-margin-top:100px;-webkit-tap-highlight-color:transparent;}  /* scroll-margin = no-JS fallback; tap-highlight off so no stray mobile flash */
 .tile{position:relative;border-radius:16px;border:1.5px solid #d9d9d9;background:#fff;
   min-height:clamp(260px,24vw,344px);padding:clamp(28px,3vw,44px);
   display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
