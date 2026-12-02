@@ -29,7 +29,7 @@
           var any=Array.prototype.some.call(g.querySelectorAll('.chip'),function(c){return c.dataset.inview==='1';});
           g.classList.toggle('is-active',any);
         });
-      },{rootMargin:'-28% 0px -28% 0px',threshold:0});
+      },{rootMargin:'-50% 0px -10% 0px',threshold:0});
       document.querySelectorAll('.tk-group .chip').forEach(function(c){io.observe(c);});
     }
   }
