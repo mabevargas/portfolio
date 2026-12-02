@@ -76,7 +76,12 @@ img{max-width:100%;display:block;}
 
 /* ---------- STATS BAND ---------- */
 .stats{background:var(--grey-band);margin-top:clamp(8px,2vw,20px);}
-.stats__inner{margin:0 auto;padding:clamp(26px,4vw,44px) var(--margin);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,4vw,48px);text-align:center;}
+.stats__inner{margin:0 auto;padding:clamp(26px,4vw,44px) var(--margin);}
+.stats__intro{font-family:"Inter",sans-serif;font-size:clamp(13px,1.3vw,15px);color:#8a8a92;margin:0 0 clamp(18px,2.6vw,30px);text-align:center;}
+.stats__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,4vw,48px);text-align:center;}
+.stat{display:block;color:inherit;border-radius:12px;padding:10px 8px;transition:background-color .25s ease,transform .25s ease;cursor:pointer;}
+@media (hover:hover){.stat:hover{background:rgba(0,0,0,.04);transform:translateY(-2px);}}
+.stat:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
 .stat .num{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(38px,5.6vw,70px);line-height:1;white-space:nowrap;}
 .stat .num .strike{text-decoration:line-through;text-decoration-thickness:3px;opacity:.7;margin-right:8px;}
 .stat .label{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(14px,1.5vw,17px);margin-top:6px;}
@@ -89,6 +94,7 @@ img{max-width:100%;display:block;}
 
 /* ---------- WORK GRID + TILES ---------- */
 .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,2.4vw,28px);}
+.work-grid .tile{scroll-margin-top:100px;}  /* so the sticky nav doesn't cover a tile scrolled to from a metric */
 .tile{position:relative;border-radius:16px;border:1.5px solid #d9d9d9;background:#fff;
   min-height:clamp(260px,24vw,344px);padding:clamp(28px,3vw,44px);
   display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
@@ -157,7 +163,8 @@ img{max-width:100%;display:block;}
 .case[data-brand="konica"]{--accent:var(--konica);}
 .case[data-brand="lasirena"]{--accent:var(--lasirena);}
 .case[data-brand="sharify"]{--accent:var(--sharify);}
-.case__title{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(44px,7vw,88px);line-height:1;margin:0 0 clamp(18px,3vw,28px);}
+.case__title{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(44px,7vw,88px);line-height:1;margin:0 0 clamp(12px,2vw,18px);}
+.case__readtime{font-family:"Inter",sans-serif;font-size:clamp(12px,1.2vw,14px);color:#8a8a92;letter-spacing:.02em;margin:0 0 clamp(16px,2.6vw,26px);}
 .case__head{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(24px,4vw,56px);align-items:start;}
 .case__sub{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(17px,1.7vw,22px);margin:0 0 2px;}
 .case__kicker{font-size:clamp(13px,1.3vw,15px);color:#6a6a72;margin:0 0 20px;}
@@ -223,7 +230,7 @@ img{max-width:100%;display:block;}
   .hero__hello,.hero__im{font-size:clamp(28px,5vw,76px);justify-self:start;transform:none;}
   .hero__name{order:3;margin-top:4px;text-align:left;}
   .hero__tesis{order:4;margin-top:clamp(10px,1.8vh,18px);white-space:normal;max-width:34ch;}
-  .stats__inner{grid-template-columns:1fr;gap:26px;}
+  .stats__grid{grid-template-columns:1fr;gap:26px;}
   .work-grid{grid-template-columns:1fr;}
   .tk-cat-label{display:none;}
   .about{grid-template-columns:1fr;}
