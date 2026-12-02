@@ -66,7 +66,7 @@ img{max-width:100%;display:block;}
   display:flex;align-items:center;justify-content:center;color:#8f8f8f;font-size:13px;text-align:center;padding:14px;}
 .hero__greet{display:contents;}
 .hero__hello{grid-column:1 / 13;grid-row:2 / 4;justify-self:end;align-self:start;font-size:clamp(40px,6.4vw,104px);}
-.hero__im{grid-column:6 / 13;grid-row:5 / 6;justify-self:start;align-self:center;font-size:clamp(30px,4.6vw,72px);}
+.hero__im{grid-column:6 / 13;grid-row:4 / 6;justify-self:start;align-self:center;transform:translateY(-19px);font-size:clamp(30px,4.6vw,72px);}
 .hero__name{grid-column:1 / 13;grid-row:6 / 9;justify-self:end;align-self:start;text-align:right;}
 /* "Maria Belen" sized off "VARGAS RUBIO" (×1.16) so both render the exact same width at any screen size */
 .hero__name .last{font-size:clamp(28px,5vw,76px);display:block;white-space:nowrap;}
@@ -210,7 +210,7 @@ img{max-width:100%;display:block;}
   .hero__photo{order:1;width:100%;max-width:none;height:auto;aspect-ratio:3/3.3;}
   .hero__greet{display:flex;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:12px;order:2;margin-top:clamp(8px,1.6vh,16px);}
   /* HELLO! I'M same size as VARGAS RUBIO (.last) */
-  .hero__hello,.hero__im{font-size:clamp(28px,5vw,76px);justify-self:start;}
+  .hero__hello,.hero__im{font-size:clamp(28px,5vw,76px);justify-self:start;transform:none;}
   .hero__name{order:3;margin-top:4px;text-align:left;}
   .hero__tesis{order:4;margin-top:clamp(10px,1.8vh,18px);white-space:normal;max-width:34ch;}
   .stats__inner{grid-template-columns:1fr;gap:26px;}
