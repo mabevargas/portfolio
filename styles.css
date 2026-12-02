@@ -3,13 +3,12 @@
    =========================================================== */
 
 /* ---------- SELF-HOSTED FONTS ----------
-   Archivo (titles) · Hand = Homemade Apple, stand-in for Figma Hand (handwritten) · Inter (copy).
-   To use Figma Hand later: replace fonts/HomemadeApple.ttf with the Figma Hand file, same name. */
+   Archivo (titles) · Hand = Figma Hand (handwritten, your merged font) · Inter (copy).
+   HandFb (Homemade Apple) stays only as a per-glyph fallback for anything Figma Hand lacks. */
 @font-face{font-family:"Archivo";src:url("fonts/Archivo.ttf") format("truetype");font-weight:100 900;font-display:swap;}
-/* Figma Hand (handwritten). This file has letters, % and + but NO digit glyphs (0-9). */
+/* Figma Hand (handwritten) — merged from both Calligraphr batches: letters + digits 0-9 + symbols. */
 @font-face{font-family:"Hand";
-  src:url("fonts/FigmaHand-Regular.ttf") format("truetype"),
-      url("fonts/FigmaHand-Regular.otf") format("opentype");
+  src:url("fonts/FigmaHand-Regular.ttf") format("truetype");
   font-weight:400 700;font-display:swap;}
 /* Homemade Apple — handwritten fallback that DOES include digits; used for numbers and as per-glyph fallback */
 @font-face{font-family:"HandFb";
@@ -78,7 +77,7 @@ img{max-width:100%;display:block;}
 /* ---------- STATS BAND ---------- */
 .stats{background:var(--grey-band);margin-top:clamp(8px,2vw,20px);}
 .stats__inner{margin:0 auto;padding:clamp(26px,4vw,44px) var(--margin);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,4vw,48px);text-align:center;}
-.stat .num{font-family:"HandFb",cursive;font-weight:700;font-size:clamp(38px,5.6vw,70px);line-height:1;white-space:nowrap;}
+.stat .num{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(38px,5.6vw,70px);line-height:1;white-space:nowrap;}
 .stat .num .strike{text-decoration:line-through;text-decoration-thickness:3px;opacity:.7;margin-right:8px;}
 .stat .label{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(14px,1.5vw,17px);margin-top:6px;}
 .stat .client{font-family:"Inter",sans-serif;font-size:14px;color:#6a6a72;margin-top:2px;}
@@ -158,7 +157,7 @@ img{max-width:100%;display:block;}
 /* headline stats band inside a case */
 .case__stats{background:var(--grey-band);margin:clamp(34px,5vw,60px) 0;}
 .case__stats-inner{margin:0 auto;padding:clamp(26px,4vw,44px) var(--margin);display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,70px);justify-content:center;text-align:center;}
-.case__stat .n{font-family:"HandFb",cursive;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1;}
+.case__stat .n{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1;}
 .case__stat .l{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(13px,1.4vw,16px);margin-top:6px;}
 /* content */
 .case__body{max-width:70ch;}
