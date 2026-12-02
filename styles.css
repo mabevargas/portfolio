@@ -72,7 +72,7 @@ img{max-width:100%;display:block;}
 .hero__name .last{font-size:clamp(28px,5vw,76px);display:block;white-space:nowrap;}
 .hero__name .first{font-size:calc(clamp(28px,5vw,76px) * 1.312);display:block;margin-bottom:-.04em;white-space:nowrap;}
 .hero__name .role{font-family:"Inter";font-weight:500;font-size:clamp(12px,1.3vw,18px);color:#2a2a33;margin-top:12px;}
-.hero__tesis{grid-column:6 / 13;grid-row:10 / 13;justify-self:start;align-self:end;max-width:none;white-space:nowrap;font-size:clamp(14px,1.4vw,18px);color:#2a2a33;margin:0;}
+.hero__tesis{grid-column:6 / 13;grid-row:9 / 11;justify-self:start;align-self:end;max-width:none;white-space:nowrap;font-size:clamp(14px,1.4vw,18px);color:#2a2a33;margin:0;}
 
 /* ---------- STATS BAND ---------- */
 .stats{background:var(--grey-band);margin-top:clamp(8px,2vw,20px);}
