@@ -89,6 +89,20 @@
     });
   });
 
+  // Work page: expandable case cards — only one open at a time; bring the opened one into view.
+  var wcases=Array.prototype.slice.call(document.querySelectorAll('.wcase'));
+  if(wcases.length){
+    wcases.forEach(function(d){
+      d.addEventListener('toggle',function(){
+        if(!d.open) return;
+        wcases.forEach(function(o){ if(o!==d && o.open) o.open=false; });
+        var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+        var y=window.scrollY + d.getBoundingClientRect().top - 86;
+        window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});
+      });
+    });
+  }
+
   // Case pages: estimated reading time (~200 words/min) from the main body copy.
   // Excludes the optional "full process" accordion so the figure matches the default read.
   var rt=document.querySelector('[data-readtime]');
