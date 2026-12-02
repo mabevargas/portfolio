@@ -33,23 +33,27 @@
       document.querySelectorAll('.tk-group .chip').forEach(function(c){io.observe(c);});
     }
 
-    // Work tiles: colour the one currently in the scroll focus band, revert the rest to grey
+    // Work tiles: colour the tile crossing the middle of the screen as you scroll, rest stay grey.
+    // Scroll-driven (not IntersectionObserver) so it stays correct on mobile Safari, whose dynamic
+    // toolbar shifts the viewport and makes a fixed observer band unreliable.
     var tiles=Array.prototype.slice.call(document.querySelectorAll('.work-grid .tile'));
-    if(tiles.length){
-      var pick=function(){
-        var mid=window.innerHeight/2,best=null,bestD=Infinity;
-        tiles.forEach(function(t){
-          if(!t._in) return;
-          var r=t.getBoundingClientRect(),c=r.top+r.height/2,d=Math.abs(c-mid);
-          if(d<bestD){bestD=d;best=t;}
-        });
-        tiles.forEach(function(t){t.classList.toggle('is-active',t===best);});
+    var grid=document.querySelector('.work-grid');
+    if(tiles.length&&grid){
+      var ticking=false;
+      var updateTiles=function(){
+        ticking=false;
+        var gr=grid.getBoundingClientRect();
+        // clear everything once the whole work grid has left the screen (either direction)
+        if(gr.bottom<0||gr.top>window.innerHeight){tiles.forEach(function(t){t.classList.remove('is-active');});return;}
+        var mid=window.innerHeight/2,active=null;
+        tiles.forEach(function(t){var r=t.getBoundingClientRect();if(r.top<=mid&&r.bottom>=mid)active=t;});
+        // keep the last active one through the small gaps between tiles (no grey flicker)
+        if(active){tiles.forEach(function(t){t.classList.toggle('is-active',t===active);});}
       };
-      var tio=new IntersectionObserver(function(entries){
-        entries.forEach(function(e){e.target._in=e.isIntersecting;});
-        pick();
-      },{rootMargin:'-40% 0px -40% 0px',threshold:0});
-      tiles.forEach(function(t){tio.observe(t);});
+      var onScrollTiles=function(){if(!ticking){ticking=true;requestAnimationFrame(updateTiles);}};
+      window.addEventListener('scroll',onScrollTiles,{passive:true});
+      window.addEventListener('resize',onScrollTiles,{passive:true});
+      updateTiles();
     }
   }
 })();
