@@ -57,6 +57,22 @@
     }
   }
 
+  // Desktop only: colour the target tile when a metric sends you to it, then let it
+  // fall back to grey on the next scroll. Nothing else changes.
+  function cueTile(tile){
+    var all=document.querySelectorAll('.work-grid .tile');
+    Array.prototype.forEach.call(all,function(t){t.classList.remove('is-cued');});
+    tile.classList.add('is-cued');
+    var armed=false,armTimer=setTimeout(function(){armed=true;},700);
+    function onScroll(){
+      if(!armed){clearTimeout(armTimer);armTimer=setTimeout(function(){armed=true;},140);return;}
+      tile.classList.remove('is-cued');
+      window.removeEventListener('scroll',onScroll);
+      clearTimeout(armTimer);
+    }
+    window.addEventListener('scroll',onScroll,{passive:true});
+  }
+
   // Results metrics → scroll the matching tile to the centre of the screen.
   // Done in JS (no hash change) so the tile never receives the browser's focus ring,
   // which on mobile stuck a blue outline on the tile after the jump.
@@ -69,6 +85,7 @@
       var y=window.scrollY+r.top-(window.innerHeight-r.height)/2;
       var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
       window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});
+      if(window.matchMedia('(hover:hover)').matches){cueTile(t);}
     });
   });
 

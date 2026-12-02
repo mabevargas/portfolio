@@ -115,10 +115,11 @@ img{max-width:100%;display:block;}
 .tile__title{font-family:"Archivo";font-weight:700;font-size:clamp(18px,2vw,24px);margin:0;color:#707070;transition:color .4s ease;}
 .tile__meta{font-size:clamp(13px,1.4vw,15px);color:#9a9a9a;margin:0;transition:color .4s ease;}
 @media (hover:hover){
-  .tile:hover{background-color:var(--tile-color);border-color:var(--tile-color);}
-  .tile:hover .tile__title,.tile:hover .tile__meta{color:#fff;}
-  .tile:hover .logo-rest{opacity:0;}
-  .tile:hover .logo-hover{opacity:1;}
+  /* .is-cued = momentarily coloured after a metric click; JS removes it on the next scroll */
+  .tile:hover,.tile.is-cued{background-color:var(--tile-color);border-color:var(--tile-color);}
+  .tile:hover .tile__title,.tile:hover .tile__meta,.tile.is-cued .tile__title,.tile.is-cued .tile__meta{color:#fff;}
+  .tile:hover .logo-rest,.tile.is-cued .logo-rest{opacity:0;}
+  .tile:hover .logo-hover,.tile.is-cued .logo-hover{opacity:1;}
 }
 /* Touch / no-hover: the tile in the scroll focus band colours in (JS adds .is-active), like the toolkit groups */
 @media (hover:none){
@@ -228,8 +229,11 @@ img{max-width:100%;display:block;}
   .hero__photo{order:1;width:100%;max-width:none;height:auto;aspect-ratio:3/3.3;}
   .hero__greet{display:flex;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:12px;order:2;margin-top:clamp(8px,1.6vh,16px);}
   /* HELLO! I'M same size as VARGAS RUBIO (.last) */
-  .hero__hello,.hero__im{font-size:clamp(28px,5vw,76px);justify-self:start;transform:none;}
+  .hero__hello,.hero__im{font-size:clamp(28px,8.4vw,80px);justify-self:start;transform:none;}
   .hero__name{order:3;margin-top:4px;text-align:left;}
+  /* bigger on mobile; .first stays width-matched to .last via the same ×1.312 */
+  .hero__name .last{font-size:clamp(28px,8.4vw,80px);}
+  .hero__name .first{font-size:calc(clamp(28px,8.4vw,80px) * 1.312);}
   .hero__tesis{order:4;margin-top:clamp(10px,1.8vh,18px);white-space:normal;max-width:34ch;}
   .stats__grid{grid-template-columns:1fr;gap:26px;}
   .work-grid{grid-template-columns:1fr;}
