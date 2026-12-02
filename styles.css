@@ -146,7 +146,8 @@ img{max-width:100%;display:block;}
 }
 /* expanded: white background, brand stroke only, full-colour logo */
 .wcase[open]{border-color:var(--brand);box-shadow:0 18px 40px -28px rgba(0,0,0,.28);}
-.wcase:focus-within{border-color:var(--brand);}
+/* keyboard focus only (not a sticky mouse-click focus): a ring, never a lingering coloured border */
+.wcase__head:focus-visible{outline:2px solid var(--brand);outline-offset:-4px;border-radius:14px;}
 
 .wcase__head{display:flex;align-items:center;gap:clamp(16px,3vw,40px);padding:clamp(20px,2.6vw,32px) clamp(22px,3vw,38px);cursor:pointer;list-style:none;}
 .wcase__head::-webkit-details-marker{display:none;}
