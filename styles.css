@@ -93,22 +93,32 @@ img{max-width:100%;display:block;}
   min-height:clamp(260px,24vw,344px);padding:clamp(28px,3vw,44px);
   display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
   gap:clamp(26px,5.2vh,60px);overflow:hidden;cursor:pointer;
-  transition:background-color .4s ease,border-color .4s ease,transform .25s ease,box-shadow .25s ease;--tile-color:var(--grey-idle);}
+  transition:background-color .4s ease,border-color .4s ease;--tile-color:var(--grey-idle);}
 .tile[data-brand="audibene"]{--tile-color:var(--audibene);}
 .tile[data-brand="konica"]{--tile-color:var(--konica);}
 .tile[data-brand="lasirena"]{--tile-color:var(--lasirena);}
 .tile[data-brand="sharify"]{--tile-color:var(--sharify);}
 .tile__logo{position:relative;width:66%;max-width:360px;height:clamp(54px,7vw,100px);display:flex;align-items:center;justify-content:center;}
+/* Konica & La Sirena logos read a little small — bump their box (desktop & mobile) */
+.tile[data-brand="konica"] .tile__logo,
+.tile[data-brand="lasirena"] .tile__logo{width:80%;max-width:420px;height:clamp(66px,8.6vw,124px);}
 .tile__logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .4s ease;}
 .tile__logo .logo-hover{opacity:0;}
 .tile__body{display:flex;flex-direction:column;gap:7px;}
 .tile__title{font-family:"Archivo";font-weight:700;font-size:clamp(18px,2vw,24px);margin:0;color:#707070;transition:color .4s ease;}
 .tile__meta{font-size:clamp(13px,1.4vw,15px);color:#9a9a9a;margin:0;transition:color .4s ease;}
 @media (hover:hover){
-  .tile:hover{transform:translateY(-3px);box-shadow:0 16px 34px -18px rgba(0,0,0,.3);background-color:var(--tile-color);border-color:var(--tile-color);}
+  .tile:hover{background-color:var(--tile-color);border-color:var(--tile-color);}
   .tile:hover .tile__title,.tile:hover .tile__meta{color:#fff;}
   .tile:hover .logo-rest{opacity:0;}
   .tile:hover .logo-hover{opacity:1;}
+}
+/* Touch / no-hover: the tile in the scroll focus band colours in (JS adds .is-active), like the toolkit groups */
+@media (hover:none){
+  .tile.is-active{background-color:var(--tile-color);border-color:var(--tile-color);}
+  .tile.is-active .tile__title,.tile.is-active .tile__meta{color:#fff;}
+  .tile.is-active .logo-rest{opacity:0;}
+  .tile.is-active .logo-hover{opacity:1;}
 }
 
 /* ---------- TOOLKIT ---------- */

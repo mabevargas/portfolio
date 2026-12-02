@@ -32,5 +32,24 @@
       },{rootMargin:'-50% 0px -10% 0px',threshold:0});
       document.querySelectorAll('.tk-group .chip').forEach(function(c){io.observe(c);});
     }
+
+    // Work tiles: colour the one currently in the scroll focus band, revert the rest to grey
+    var tiles=Array.prototype.slice.call(document.querySelectorAll('.work-grid .tile'));
+    if(tiles.length){
+      var pick=function(){
+        var mid=window.innerHeight/2,best=null,bestD=Infinity;
+        tiles.forEach(function(t){
+          if(!t._in) return;
+          var r=t.getBoundingClientRect(),c=r.top+r.height/2,d=Math.abs(c-mid);
+          if(d<bestD){bestD=d;best=t;}
+        });
+        tiles.forEach(function(t){t.classList.toggle('is-active',t===best);});
+      };
+      var tio=new IntersectionObserver(function(entries){
+        entries.forEach(function(e){e.target._in=e.isIntersecting;});
+        pick();
+      },{rootMargin:'-40% 0px -40% 0px',threshold:0});
+      tiles.forEach(function(t){tio.observe(t);});
+    }
   }
 })();
