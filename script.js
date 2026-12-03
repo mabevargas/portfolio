@@ -103,19 +103,22 @@
     });
   }
 
-  // Case pages (mobile): sticky bar under the nav with the case name, shown once the title scrolls away.
+  // Case pages (mobile): sticky bar under the nav with the case name. It appears once the reader
+  // is past the grey stats band (into the body) so it never slices the big header numbers.
   var caseBar=document.querySelector('.case__bar');
-  var caseTitle=document.querySelector('.case__title');
-  if(caseBar&&caseTitle){
+  var caseSentinel=document.querySelector('.case__stats')||document.querySelector('.case__title');
+  if(caseBar&&caseSentinel){
     var navEl=document.getElementById('nav');
-    var placeBar=function(){caseBar.style.top=(navEl?navEl.offsetHeight:56)+'px';};
+    var navH=function(){return navEl?navEl.offsetHeight:56;};
+    var placeBar=function(){caseBar.style.top=navH()+'px';};
     placeBar();
     window.addEventListener('resize',placeBar,{passive:true});
     if('IntersectionObserver' in window){
       var cio=new IntersectionObserver(function(entries){
-        caseBar.classList.toggle('is-visible',!entries[0].isIntersecting);
-      },{rootMargin:'-'+(navEl?navEl.offsetHeight:56)+'px 0px 0px 0px',threshold:0});
-      cio.observe(caseTitle);
+        // show once the sentinel's bottom has scrolled above the nav line
+        caseBar.classList.toggle('is-visible',entries[0].boundingClientRect.bottom < navH()+2);
+      },{rootMargin:'-'+navH()+'px 0px 0px 0px',threshold:[0,1]});
+      cio.observe(caseSentinel);
     }
   }
 
