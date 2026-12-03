@@ -233,14 +233,14 @@ img{max-width:100%;display:block;}
 .case__bar[data-brand="lasirena"]{--accent:var(--lasirena);}
 .case__bar[data-brand="sharify"]{--accent:var(--sharify);}
 @media (max-width:860px){
-  .case__bar{display:flex;align-items:center;gap:9px;position:fixed;left:0;right:0;top:0;z-index:40;
-    background:#fff;border-bottom:1px solid #ececec;box-shadow:0 6px 16px -12px rgba(0,0,0,.35);
-    font-family:"Archivo",sans-serif;font-weight:700;font-size:14px;letter-spacing:.01em;color:var(--ink);
-    padding:10px var(--margin);
+  .case__bar{display:flex;align-items:baseline;gap:8px;position:fixed;left:0;right:0;top:0;z-index:40;
+    background:var(--accent,#333);color:#fff;box-shadow:0 6px 16px -12px rgba(0,0,0,.4);
+    font-family:"Archivo",sans-serif;font-size:14px;padding:11px var(--margin);
     transform:translateY(-100%);opacity:0;pointer-events:none;
     transition:transform .28s ease,opacity .28s ease;}
-  .case__bar::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent,#999);flex:none;}
   .case__bar.is-visible{transform:translateY(0);opacity:1;}
+  .case__bar-name{font-weight:700;}
+  .case__bar-time{font-weight:400;font-size:13px;opacity:.92;}
 }
 .case{--accent:#999;}
 .case[data-brand="audibene"]{--accent:var(--audibene);}

@@ -103,37 +103,51 @@
     });
   }
 
-  // Case pages (mobile): sticky bar under the nav with the case name. It appears once the reader
-  // is past the grey stats band (into the body) so it never slices the big header numbers.
+  // Case pages: total reading time (~200 words/min) from the main body copy.
+  // Excludes the optional "full process" accordion so the figure matches the default read.
+  var totalMins=0;
+  var caseBodies=Array.prototype.slice.call(document.querySelectorAll('.case__body')).filter(function(b){return !b.closest('.accordion');});
+  if(caseBodies.length){
+    var words=0;
+    caseBodies.forEach(function(b){var t=(b.textContent||'').trim();if(t){words+=t.split(/\s+/).length;}});
+    totalMins=Math.max(1,Math.round(words/200));
+    Array.prototype.forEach.call(document.querySelectorAll('[data-readtime]'),function(el){el.textContent=totalMins+' min read';});
+  }
+
+  // Case pages (mobile): sticky bar under the nav with the case name + live minutes left.
   var caseBar=document.querySelector('.case__bar');
-  var caseSentinel=document.querySelector('.case__stats')||document.querySelector('.case__title');
-  if(caseBar&&caseSentinel){
+  var caseTitle=document.querySelector('.case__title');
+  if(caseBar&&caseTitle){
     var navEl=document.getElementById('nav');
     var navH=function(){return navEl?navEl.offsetHeight:56;};
     var placeBar=function(){caseBar.style.top=navH()+'px';};
     placeBar();
     window.addEventListener('resize',placeBar,{passive:true});
+    // reveal once the title has scrolled above the nav line
     if('IntersectionObserver' in window){
       var cio=new IntersectionObserver(function(entries){
-        // show once the sentinel's bottom has scrolled above the nav line
-        caseBar.classList.toggle('is-visible',entries[0].boundingClientRect.bottom < navH()+2);
-      },{rootMargin:'-'+navH()+'px 0px 0px 0px',threshold:[0,1]});
-      cio.observe(caseSentinel);
+        caseBar.classList.toggle('is-visible',!entries[0].isIntersecting);
+      },{rootMargin:'-'+navH()+'px 0px 0px 0px',threshold:0});
+      cio.observe(caseTitle);
     }
-  }
-
-  // Case pages: estimated reading time (~200 words/min) from the main body copy.
-  // Excludes the optional "full process" accordion so the figure matches the default read.
-  var rts=document.querySelectorAll('[data-readtime]');
-  if(rts.length){
-    var words=0;
-    Array.prototype.slice.call(document.querySelectorAll('.case__body'))
-      .filter(function(b){return !b.closest('.accordion');})
-      .forEach(function(b){
-        var t=(b.textContent||'').trim();
-        if(t){words+=t.split(/\s+/).length;}
-      });
-    var mins=Math.max(1,Math.round(words/200));
-    Array.prototype.forEach.call(rts,function(el){el.textContent=mins+' min read';});
+    // live "X min left": shrinks as the reader moves through the article
+    var timeEl=caseBar.querySelector('[data-timeleft]');
+    var endEl=document.querySelector('.next-case')||document.querySelector('.connect');
+    if(timeEl&&totalMins){
+      var ticking=false;
+      var updateLeft=function(){
+        ticking=false;
+        var top=caseTitle.getBoundingClientRect().top+window.scrollY;
+        var end=endEl?endEl.getBoundingClientRect().top+window.scrollY:document.body.scrollHeight;
+        var span=Math.max(1,end-top);
+        var frac=Math.min(1,Math.max(0,(window.scrollY+window.innerHeight*0.35-top)/span));
+        var left=Math.ceil(totalMins*(1-frac));
+        timeEl.textContent=left>=1?'· '+left+' min left':'';
+      };
+      var onLeft=function(){if(!ticking){ticking=true;requestAnimationFrame(updateLeft);}};
+      window.addEventListener('scroll',onLeft,{passive:true});
+      window.addEventListener('resize',onLeft,{passive:true});
+      updateLeft();
+    }
   }
 })();
