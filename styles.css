@@ -140,10 +140,12 @@ img{max-width:100%;display:block;}
 /* hover on a COLLAPSED card: white background, brand stroke + brand toggle (logo handled below) */
 @media (hover:hover){
   .wcase:not([open]):hover{border-color:var(--brand);}
+  .wcase:not([open]):hover .wcase__title{color:var(--brand);}
   .wcase:not([open]):hover .wcase__toggle{color:var(--brand);}
 }
 /* expanded: white background, brand stroke only, full-colour logo */
 .wcase[open]{border-color:var(--brand);box-shadow:0 18px 40px -28px rgba(0,0,0,.28);}
+.wcase[open] .wcase__title{color:var(--brand);}  /* title stays brand-coloured while open (mobile + desktop) */
 /* keyboard focus only (not a sticky mouse-click focus): a ring, never a lingering coloured border */
 .wcase__head:focus-visible{outline:2px solid var(--brand);outline-offset:-4px;border-radius:14px;}
 
@@ -181,6 +183,7 @@ img{max-width:100%;display:block;}
 .wcase__cta{display:inline-block;background:var(--brand);color:#fff;font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(14px,1.4vw,16px);padding:13px 26px;border-radius:999px;transition:transform .2s ease,filter .2s ease;}
 @media (hover:hover){.wcase__cta:hover{transform:translateY(-2px);filter:brightness(1.05);}}
 .wcase__cta:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+.wcase__cta .cta-short{display:none;}  /* desktop shows the per-brand label; mobile swaps to the short one */
 @media (max-width:860px){
   .wcase__head{flex-wrap:wrap;gap:10px 14px;}
   .wcase__intro{flex:1 1 60%;order:1;}
