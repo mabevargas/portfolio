@@ -191,6 +191,8 @@ img{max-width:100%;display:block;}
   .wcase__logo{order:3;flex:1 1 100%;width:150px;max-width:150px;height:46px;}
   .wcase__logo img{object-position:left center;}
   .wcase__facts{grid-template-columns:1fr;}
+  .wcase__cta .cta-full{display:none;}
+  .wcase__cta .cta-short{display:inline;}
 }
 
 /* ---------- TOOLKIT ---------- */
