@@ -265,21 +265,43 @@ img{max-width:100%;display:block;}
 .case__body strong{font-weight:700;}
 .imgph{background:#ededed;border:1px solid #e0e0e0;border-radius:10px;min-height:200px;display:flex;align-items:center;justify-content:center;color:#9a9a9a;font-size:13px;text-align:center;padding:16px;margin:10px 0 22px;}
 .two-up{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+/* conversion-point circles */
+.case__crs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,30px);margin:clamp(20px,2.6vw,30px) 0 clamp(26px,3.2vw,34px);}
+.cr{background:var(--accent);color:#fff;border-radius:50%;aspect-ratio:2.3/1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px 24px;}
+.cr__n{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(18px,2vw,26px);line-height:1;margin-bottom:5px;}
+.cr__l{font-size:clamp(12px,1.15vw,14px);line-height:1.25;max-width:20ch;}
+/* experiment: text beside its before/after screenshots */
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:start;margin:clamp(42px,6vw,66px) 0 0;}
+.exp__text>*:first-child{margin-top:0;}
+.exp--media-left .exp__text{order:2;}
+.exp--media-left .exp__media{order:1;}
+.exp__media{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,16px);}
+.shot{border:1px solid #e2e2e2;border-radius:10px;overflow:hidden;background:#fff;}
+.shot__label{font-family:"Archivo",sans-serif;font-weight:700;font-size:12px;letter-spacing:.03em;text-align:center;padding:7px;color:#fff;}
+.shot__label--orig{background:#b7b7bf;}
+.shot__label--var{background:var(--accent);}
+.shot__img{min-height:clamp(220px,28vw,340px);background:#ededed;display:flex;align-items:center;justify-content:center;color:#9a9a9a;font-size:12px;text-align:center;padding:12px;}
 /* accordion */
 .accordion{border:1.5px solid var(--accent);border-radius:14px;margin:clamp(26px,4vw,40px) 0;overflow:hidden;max-width:none;}
-.accordion>summary{list-style:none;cursor:pointer;padding:clamp(20px,2.6vw,30px);font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,22px);
+.accordion>summary{list-style:none;cursor:pointer;padding:clamp(20px,2.6vw,30px) clamp(22px,3vw,34px);gap:20px;
   display:flex;justify-content:space-between;align-items:center;background:var(--accent);color:#fff;}
 .accordion>summary::-webkit-details-marker{display:none;}
-.accordion>summary .plus{font-size:1.4em;line-height:1;transition:transform .3s;}
-.accordion[open]>summary .plus{transform:rotate(45deg);}
+.accordion__head{display:flex;flex-direction:column;gap:3px;}
+.accordion__title{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,22px);line-height:1.15;}
+.accordion__sub{font-size:clamp(12px,1.2vw,14px);opacity:.85;}
+.accordion .plus{position:relative;width:24px;height:24px;flex:none;}
+.accordion .plus::before,.accordion .plus::after{content:"";position:absolute;background:#fff;border-radius:2px;}
+.accordion .plus::before{left:3px;right:3px;top:11px;height:2px;}
+.accordion .plus::after{top:3px;bottom:3px;left:11px;width:2px;transition:transform .3s;}
+.accordion[open] .plus::after{transform:scaleY(0);}
 .accordion__inner{padding:clamp(22px,3vw,36px);}
 .accordion__inner>*:first-child{margin-top:0;}
 /* next case bar */
 .next-case{display:flex;align-items:center;justify-content:space-between;gap:20px;border-radius:14px;padding:clamp(22px,3vw,32px) clamp(24px,3.4vw,40px);
   margin:clamp(40px,6vw,72px) 0 0;color:#fff;transition:transform .25s ease;}
 .next-case:hover{transform:translateY(-3px);}
-.next-case .nc-label{font-size:14px;opacity:.9;}
-.next-case .nc-title{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(18px,2vw,24px);margin-top:2px;}
+.next-case .nc-label{display:block;font-size:14px;opacity:.9;}
+.next-case .nc-title{display:block;font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(18px,2vw,24px);margin-top:4px;}
 .next-case img{width:clamp(110px,16vw,180px);height:auto;filter:brightness(0) invert(1);opacity:.95;}
 
 /* ---------- CONNECT (footer) ---------- */
@@ -327,5 +349,10 @@ img{max-width:100%;display:block;}
   .case__quote{order:3;margin:0 0 clamp(16px,3.5vw,22px);}  /* keep the current mobile order: quote, then the facts */
   .case__meta{order:4;margin:0;}
   .two-up{grid-template-columns:1fr;}
+  .case__crs{grid-template-columns:1fr;gap:12px;}
+  .cr{aspect-ratio:auto;border-radius:36px;padding:16px 22px;}
+  .exp{grid-template-columns:1fr;gap:22px;}
+  .exp--media-left .exp__text{order:1;}
+  .exp--media-left .exp__media{order:2;}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto;}}
