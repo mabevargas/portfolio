@@ -105,8 +105,8 @@
 
   // Case pages: estimated reading time (~200 words/min) from the main body copy.
   // Excludes the optional "full process" accordion so the figure matches the default read.
-  var rt=document.querySelector('[data-readtime]');
-  if(rt){
+  var rts=document.querySelectorAll('[data-readtime]');
+  if(rts.length){
     var words=0;
     Array.prototype.slice.call(document.querySelectorAll('.case__body'))
       .filter(function(b){return !b.closest('.accordion');})
@@ -115,6 +115,6 @@
         if(t){words+=t.split(/\s+/).length;}
       });
     var mins=Math.max(1,Math.round(words/200));
-    rt.textContent=mins+' min read';
+    Array.prototype.forEach.call(rts,function(el){el.textContent=mins+' min read';});
   }
 })();
