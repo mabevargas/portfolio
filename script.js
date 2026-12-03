@@ -103,6 +103,22 @@
     });
   }
 
+  // Case pages (mobile): sticky bar under the nav with the case name, shown once the title scrolls away.
+  var caseBar=document.querySelector('.case__bar');
+  var caseTitle=document.querySelector('.case__title');
+  if(caseBar&&caseTitle){
+    var navEl=document.getElementById('nav');
+    var placeBar=function(){caseBar.style.top=(navEl?navEl.offsetHeight:56)+'px';};
+    placeBar();
+    window.addEventListener('resize',placeBar,{passive:true});
+    if('IntersectionObserver' in window){
+      var cio=new IntersectionObserver(function(entries){
+        caseBar.classList.toggle('is-visible',!entries[0].isIntersecting);
+      },{rootMargin:'-'+(navEl?navEl.offsetHeight:56)+'px 0px 0px 0px',threshold:0});
+      cio.observe(caseTitle);
+    }
+  }
+
   // Case pages: estimated reading time (~200 words/min) from the main body copy.
   // Excludes the optional "full process" accordion so the figure matches the default read.
   var rts=document.querySelectorAll('[data-readtime]');

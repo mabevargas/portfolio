@@ -226,6 +226,21 @@ img{max-width:100%;display:block;}
   display:flex;align-items:center;justify-content:center;color:#8f8f8f;font-size:13px;text-align:center;padding:14px;position:sticky;top:30px;}
 
 /* ---------- CASE STUDY PAGE ---------- */
+/* mobile sticky sub-header showing the current case name (JS toggles .is-visible below the fold) */
+.case__bar{display:none;}
+.case__bar[data-brand="audibene"]{--accent:var(--audibene);}
+.case__bar[data-brand="konica"]{--accent:var(--konica);}
+.case__bar[data-brand="lasirena"]{--accent:var(--lasirena);}
+.case__bar[data-brand="sharify"]{--accent:var(--sharify);}
+@media (max-width:860px){
+  .case__bar{display:block;position:fixed;left:0;right:0;top:0;z-index:40;
+    background:#fff;border-bottom:1px solid #eee;box-shadow:0 4px 14px -10px rgba(0,0,0,.4);
+    font-family:"Archivo",sans-serif;font-weight:700;font-size:15px;color:var(--accent,#333);
+    padding:11px var(--margin);
+    transform:translateY(-100%);opacity:0;pointer-events:none;
+    transition:transform .28s ease,opacity .28s ease;}
+  .case__bar.is-visible{transform:translateY(0);opacity:1;}
+}
 .case{--accent:#999;}
 .case[data-brand="audibene"]{--accent:var(--audibene);}
 .case[data-brand="konica"]{--accent:var(--konica);}
@@ -282,18 +297,21 @@ img{max-width:100%;display:block;}
 .shot__label--var{background:var(--accent);}
 .shot__img{min-height:clamp(220px,28vw,340px);background:#ededed;display:flex;align-items:center;justify-content:center;color:#9a9a9a;font-size:12px;text-align:center;padding:12px;}
 /* accordion */
-.accordion{border:1.5px solid var(--accent);border-radius:14px;margin:clamp(26px,4vw,40px) 0;overflow:hidden;max-width:none;}
+/* styled like the Work tiles: white card, brand stroke, + that morphs to − */
+.accordion{border:1.5px solid var(--accent);border-radius:14px;margin:clamp(26px,4vw,40px) 0;overflow:hidden;max-width:none;background:#fff;}
 .accordion>summary{list-style:none;cursor:pointer;padding:clamp(20px,2.6vw,30px) clamp(22px,3vw,34px);gap:20px;
-  display:flex;justify-content:space-between;align-items:center;background:var(--accent);color:#fff;}
+  display:flex;justify-content:space-between;align-items:center;background:#fff;color:var(--ink);}
 .accordion>summary::-webkit-details-marker{display:none;}
 .accordion__head{display:flex;flex-direction:column;gap:3px;}
-.accordion__title{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,22px);line-height:1.15;}
-.accordion__sub{font-size:clamp(12px,1.2vw,14px);opacity:.85;}
-.accordion .plus{position:relative;width:24px;height:24px;flex:none;}
-.accordion .plus::before,.accordion .plus::after{content:"";position:absolute;background:#fff;border-radius:2px;}
+.accordion__title{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(17px,1.8vw,22px);line-height:1.15;color:var(--ink);transition:color .3s ease;}
+.accordion__sub{font-size:clamp(12px,1.2vw,14px);color:#8a8a92;}
+@media (hover:hover){.accordion>summary:hover .accordion__title{color:var(--accent);}}
+.accordion .plus{position:relative;width:24px;height:24px;flex:none;color:var(--accent);}
+.accordion .plus::before,.accordion .plus::after{content:"";position:absolute;background:currentColor;border-radius:2px;}
 .accordion .plus::before{left:3px;right:3px;top:11px;height:2px;}
 .accordion .plus::after{top:3px;bottom:3px;left:11px;width:2px;transition:transform .3s;}
 .accordion[open] .plus::after{transform:scaleY(0);}
+.accordion[open] .accordion__inner{border-top:1px solid #eee;}
 .accordion__inner{padding:clamp(22px,3vw,36px);}
 .accordion__inner>*:first-child{margin-top:0;}
 /* next case bar */
