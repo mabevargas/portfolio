@@ -288,9 +288,9 @@ img{max-width:100%;display:block;}
 .cr__l{font-size:clamp(12px,1.15vw,14px);line-height:1.25;max-width:20ch;}
 /* experiment: text beside its before/after screenshots */
 .exp{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;align-items:start;margin:clamp(42px,6vw,66px) 0 0;}
-.exp__text{grid-column:1 / 5;}
+.exp__text{grid-column:1 / 5;grid-row:1;}
 .exp__text>*:first-child{margin-top:0;}
-.exp__media{grid-column:5 / 13;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;align-items:start;}
+.exp__media{grid-column:5 / 13;grid-row:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px;align-items:start;}
 .exp--media-left .exp__text{grid-column:9 / 13;}
 .exp--media-left .exp__media{grid-column:1 / 9;}
 .shot{margin:0;overflow:hidden;background:#fff;}   /* square corners, no border; reset the default <figure> margin */
@@ -370,7 +370,7 @@ img{max-width:100%;display:block;}
   .case__crs{grid-template-columns:1fr;gap:12px;}
   .cr{aspect-ratio:auto;border-radius:36px;padding:16px 22px;}
   .exp{grid-template-columns:1fr;row-gap:22px;}
-  .exp__text,.exp__media,.exp--media-left .exp__text,.exp--media-left .exp__media{grid-column:auto;}
+  .exp__text,.exp__media,.exp--media-left .exp__text,.exp--media-left .exp__media{grid-column:auto;grid-row:auto;}
   .exp__media{grid-template-columns:1fr;row-gap:16px;}   /* stack: Original on top, Variation below */
   .next-case .nc-title{display:none;}            /* mobile: just the label + logo, no arrow */
 }
