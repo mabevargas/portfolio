@@ -371,7 +371,7 @@ img{max-width:100%;display:block;}
   .cr{aspect-ratio:auto;border-radius:36px;padding:16px 22px;}
   .exp{grid-template-columns:1fr;row-gap:22px;}
   .exp__text,.exp__media,.exp--media-left .exp__text,.exp--media-left .exp__media{grid-column:auto;grid-row:auto;}
-  .exp__media{grid-template-columns:1fr;row-gap:16px;}   /* stack: Original on top, Variation below */
+  .exp__media{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;}   /* Original + Variation side by side */
   .next-case .nc-title{display:none;}            /* mobile: just the label + logo, no arrow */
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto;}}
