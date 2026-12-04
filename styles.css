@@ -287,12 +287,12 @@ img{max-width:100%;display:block;}
 .cr__n{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(18px,2vw,26px);line-height:1;margin-bottom:5px;}
 .cr__l{font-size:clamp(12px,1.15vw,14px);line-height:1.25;max-width:20ch;}
 /* experiment: text beside its before/after screenshots */
-.exp{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,56px);align-items:start;margin:clamp(42px,6vw,66px) 0 0;}
+.exp{display:grid;grid-template-columns:minmax(0,0.8fr) minmax(0,1.3fr);gap:clamp(22px,3vw,40px);align-items:start;margin:clamp(42px,6vw,66px) 0 0;}
 .exp__text>*:first-child{margin-top:0;}
 .exp--media-left .exp__text{order:2;}
 .exp--media-left .exp__media{order:1;}
-.exp__media{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.4vw,16px);align-items:start;}
-.shot{border:1px solid #e2e2e2;overflow:hidden;background:#fff;}   /* square corners */
+.exp__media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;align-items:start;}
+.shot{margin:0;overflow:hidden;background:#fff;}   /* square corners, no border; reset the default <figure> margin */
 .shot__label{font-family:"Archivo",sans-serif;font-weight:700;font-size:12px;letter-spacing:.03em;text-align:center;padding:7px;color:#fff;}
 .shot__label--orig{background:#b7b7bf;}
 .shot__label--var{background:var(--accent);}
