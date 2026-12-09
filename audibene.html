@@ -64,17 +64,27 @@
       <p>My tests impacted <strong>CR1 and CR2</strong> directly, getting users to the questionnaire and turning them into leads. CR3 was owned by the sales team downstream. The discipline of the programme lived in that balance: push CR1 and CR2, but never in a way that lowered the quality of the leads passed to sales. More leads but worse appointments wasn't a win, and we treated it that way.</p>
 
       <div class="exp">
-        <h2 class="exp__title">Experiment 1 | Social proof, and a failure I'm glad I ran</h2>
+        <h2 class="exp__title">Experiment 1 | The Core Win</h2>
         <div class="exp__text">
-          <p><strong>Hypothesis:</strong> if we add more social proof across the landing page, first-time visitors will trust it more and feel readier to share their data, lifting CR1 (reaching the questionnaire) and CR2 (completing it as a lead).</p>
-          <p>I kept the additions subtle and close to the original layout, so I wouldn't risk CR1 or CR2: view counts, share numbers, a Q&amp;A section with likes, and star-rated user reviews.</p>
-          <p><strong>It underperformed.</strong> CR1 came in around −9%, questionnaire entries around −10%. I'd deliberately stopped the test before significance to protect the funnel, so I treated these as directional, not conclusive.</p>
-          <p>But the segment data is where it got genuinely interesting. Scroll-depth showed the <strong>last CTA rise +52% on desktop</strong>, while Success Page reachability stayed basically flat. Put those together and the diagnosis was hard to miss: <strong>the trust elements were simply too far down the page.</strong> The people who reached them engaged more; most people just never got that far.</p>
-          <p>So instead of a dead end, I came away with a sharper question to ask next.</p>
+          <p><strong>Hypothesis:</strong> If we bring real-user testimonials, the technology story and visible trust signals together before the questionnaire, first-time visitors will trust the service enough to share their details, lifting lead creation (CR1) and appointment booking (CR2).</p>
+          <p>Earlier tests had shown each of these working on its own: real-user content built rapport with first-time buyers, and the 2-chip technology story set the product apart. My manager proposed combining them on one of our main entry points. We prioritised the changes together, and I designed the final variation: benefit ticks above the fold, a problem/solution block leading to the 2-chip answer, video testimonials, and trust badges from TÜV Süd, Google Reviews, Trustpilot and Bewertet.de. A developer built it, and I set up the test and tracking in Optimizely. It was a deliberate push test: combining proven elements for the biggest lift, rather than isolating one change.</p>
+          <p>At the top of the funnel, questionnaire entries dipped slightly (−2% to −4%). But the people who entered were more likely to finish: completion at the personal-data steps, postcode and phone number, rose by 4% to 10%. Lead creation went up 11% (95% significance) and appointment booking 16% (90%), which added up to 29% more appointments per visitor.</p>
+          <p>The effect carried through to the call centre too. First-call reachability rose 10.3%, so consultants spent less time chasing leads and more time talking to people ready for the next step.</p>
         </div>
         <div class="exp__media">
           <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/audibene-exp1-original.png" alt=""></figure>
           <figure class="shot"><figcaption class="shot__label shot__label--var">Variation</figcaption><img class="shot__img" src="assets/audibene-exp1-variation.png" alt=""></figure>
+        </div>
+      </div>
+
+      <div class="exp exp--results">
+        <div class="exp__text">
+          <p><strong>CR1 +11% · CR2 +16% · Appointments per visitor +29% · First-call reachability +10.3%</strong></p>
+          <p><strong>Why CR2 shows lower significance:</strong> CR2 is measured only on leads, against many more visitors for CR1, so its larger uplift carries less certainty. Appointments per visitor is measured across all visitors again, and that one was significant. My team and I presented the results and recommended a full rollout; the variation went live globally.</p>
+          <p><strong>What it showed:</strong> people share personal details more readily once they've seen proof from others like them. A few fewer clicks at the top was the price of better results everywhere below. And because four elements changed at once, I can't say which one carried the most weight. That was the trade-off we chose, and the natural next step would have been to remove one element at a time.</p>
+        </div>
+        <div class="exp__media exp__media--single">
+          <figure class="shot"><img class="shot__img" src="assets/audibene-exp1-graph.png" alt="Results by conversion metric"></figure>
         </div>
       </div>
 
