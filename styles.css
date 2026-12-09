@@ -269,6 +269,9 @@ img{max-width:100%;display:block;}
 /* headline stats band inside a case */
 .case__stats{background:var(--grey-band);margin:clamp(34px,5vw,60px) 0;}
 .case__stats-inner{margin:0 auto;padding:clamp(26px,4vw,44px) var(--margin);display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,70px);justify-content:center;text-align:center;}
+.case__stats-inner--labeled{flex-direction:column;align-items:center;gap:clamp(14px,2vw,22px);}
+.case__stats-intro{font-family:"Inter",sans-serif;font-size:clamp(13px,1.3vw,15px);color:#8a8a92;margin:0;text-align:center;}
+.case__stats-row{display:flex;flex-wrap:wrap;gap:clamp(20px,5vw,70px);justify-content:center;text-align:center;}
 .case__stat .n{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(40px,6vw,68px);line-height:1;}
 .case__stat .l{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(13px,1.4vw,16px);margin-top:6px;}
 /* content */
