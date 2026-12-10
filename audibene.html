@@ -30,7 +30,7 @@
       <div class="case__meta">
         <span><b>Role:</b> CRO / Experimentation (hypothesis, design, execution &amp; analysis)</span>
         <span><b>Context:</b> In-house display team, lead-generation landing pages</span>
-        <span><b>Tools:</b> Optimizely · Mouseflow · DOMO · Figma</span>
+        <span><b>Tools:</b> Optimizely · Mouseflow · Domo · Figma</span>
         <span><b>Markets:</b> Germany</span>
       </div>
       <p class="case__quote">A high-velocity testing programme where I owned the full loop, from hypothesis to variant design to reading the result. Including the tests that didn't work, because those are usually where the good stuff hides.</p>
@@ -62,10 +62,10 @@
         <div class="cr"><span class="cr__n">CR2</span><span class="cr__l">Appointment Booking Rate</span></div>
         <div class="cr"><span class="cr__n">CR3</span><span class="cr__l">Product Purchase</span></div>
       </div>
-      <p>My tests impacted <strong>CR1 and CR2</strong> directly, getting users to the questionnaire and turning them into leads. CR3 was owned by the sales team downstream. The discipline of the programme lived in that balance: push CR1 and CR2, but never in a way that lowered the quality of the leads passed to sales. More leads but worse appointments wasn't a win, and we treated it that way.</p>
+      <p>My tests impacted <strong>CR1 and CR2</strong> directly, turning visitors into leads (CR1) and leads into booked appointments (CR2). CR3 was owned by the sales team downstream. The discipline of the programme lived in that balance: push CR1 and CR2, but never in a way that lowered the quality of the leads passed to sales. More leads but worse appointments wasn't a win, and we treated it that way.</p>
 
       <h2>Why these two examples</h2>
-      <p>Out of 50 tests, these two teach the same lesson from opposite ends: one shows what happens when you push people before they trust you, the other what happens when you build that trust first.</p>
+      <p>Out of 50 tests, these two teach the same lesson from opposite ends: the first shows what happens when you build trust before the ask, the second what happens when you push people before they trust you.</p>
 
       <div class="exp">
         <h2 class="exp__title">Experiment 1 | The Core Win</h2>
@@ -112,8 +112,8 @@
       <div class="exp exp--media-left exp--cont">
         <div class="exp__text">
           <p>In the second test I simplified the choice to Below 50 and 50 and older, added loading screens to build curiosity before showing availability, and added short lines of micro-copy inside the questionnaire explaining why each question was asked and what the phone call would be about.</p>
-          <p>The entry problem got worse: CR1 fell 30.3% and entries 41.8%. Asking for age before giving people a reason creates friction, however the choice is framed. We retired the age-gated CTA.</p>
-          <p>But one metric moved the other way: first-call reachability rose 20.4%. There are two plausible reasons, and the test can't separate them: the age gate may have filtered for more motivated people, or the micro-copy may have prepared them for the call. I proposed testing the micro-copy on its own to find out. That test never ran, but the thinking behind it did.</p>
+          <p>The entry problem got worse: CR1 fell 30.3% (92% significance) and entries 41.8%. Asking for age before giving people a reason creates friction, however the choice is framed. We retired the age-gated CTA.</p>
+          <p>But one metric moved the other way. First-call reachability rose 20.4%, a directional signal rather than a significant result, but too large to ignore. There were two plausible reasons, and the test couldn't separate them: the age gate may have filtered for more motivated people, or the micro-copy may have prepared them for the call. I proposed testing the micro-copy on its own to find out. That test never ran, but the thinking behind it did.</p>
         </div>
         <div class="exp__media">
           <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/audibene-exp2b-original.png" alt=""></figure>
@@ -127,7 +127,7 @@
           <div class="case__stat"><div class="n">−28% → −41.8%</div><div class="l">Questionnaire entries</div></div>
           <div class="case__stat"><div class="n">+20.4%</div><div class="l">First-call reachability</div></div>
         </div>
-        <p class="exp__full"><strong>What it showed:</strong> asking for something personal before giving a reason costs entries. A losing test isn't always a dead end: reading the whole funnel is what justified the second iteration and surfaced the reachability lift. And bundled changes hide their causes, which is why I now isolate the change I care most about.</p>
+        <p class="exp__full"><strong>What it showed:</strong> asking for something personal before giving a reason costs entries. A losing test isn't always a dead end: reading the whole funnel is what justified the second iteration and surfaced the reachability signal. And bundled changes hide their causes, which is why I now choose deliberately: isolate when I need to learn, bundle when I need impact.</p>
       </div>
 
       <h2>What the programme really shows</h2>
@@ -142,11 +142,11 @@
       <div class="accordion__inner case__body">
         <h3>How I set up a test</h3>
         <p>Before writing a hypothesis, I answered five questions: where the traffic came from, how much there was (to estimate how long a test needed to run), what each channel and country was aiming for, what the ad had promised, and how the audience behaved. Then I set up tracking for every step of the questionnaire, not just entry and lead creation. That's what made the step-level insights in both experiments possible: without it, the −63.4% drop after the age click and the gains at the postcode and phone steps would have been invisible.</p>
+        <p>I made rollout decisions on primary metrics that reached significance. Secondary metrics, like call-centre reachability, I treated as directional signals: not proof, but the starting point for the next hypothesis.</p>
         <h3>Experiment 1: behind the numbers</h3>
         <ul>
           <li><strong>Choosing the success metric.</strong> The test was set up to optimise CR1 × CR2, appointments per visitor, rather than leads alone. A push test that brought in more leads but fewer appointments wouldn't have counted as a win.</li>
-          <li><strong>Why the significance levels differ:</strong> CR2 is measured only on leads, against many more visitors for CR1, so its larger uplift carries less certainty. Appointments per visitor is measured across all visitors again, and that one was significant. My team and I presented the results and recommended a full rollout; the variation went live globally.</li>
-          <li><strong>Net leads.</strong> Net CR1 rose 11.8%. (Leads after removing duplicates and invalid entries.)</li>
+          <li><strong>Why the significance levels differ:</strong> CR2 is measured only on leads, against many more visitors for CR1, so its larger uplift carries less certainty. Appointments per visitor, measured across all visitors, reached 90% significance, and that was the metric the rollout decision rested on. My team and I presented the results and recommended a full rollout; the variation went live globally.</li>
           <li><strong>From design to build.</strong> I designed the variation in Figma and handed it to a developer, then QA'd it on desktop and mobile before launch.</li>
         </ul>
         <h3>Experiment 2: behind the numbers</h3>
