@@ -293,14 +293,14 @@ img{max-width:100%;display:block;}
 /* experiment: text beside its before/after screenshots */
 .exp{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:20px;align-items:start;margin:clamp(26px,3.5vw,40px) 0 0;}
 .exp__title{grid-column:1 / 13;grid-row:1;margin:0 0 clamp(8px,1.2vw,14px);}
-.exp__media--single{grid-template-columns:1fr;}
+.exp__media.exp__media--single{grid-template-columns:1fr;}
 .exp__full{grid-column:1 / 13;grid-row:3;margin:clamp(16px,2vw,24px) 0 0;}
 .exp__statrow{grid-column:1 / 13;grid-row:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,3vw,40px);text-align:center;align-items:start;margin:clamp(4px,1vw,10px) 0 clamp(16px,2.2vw,26px);padding:clamp(16px,2.2vw,24px) 0;border-top:1px solid #e7e7ec;border-bottom:1px solid #e7e7ec;}
 .exp__statrow .n{font-size:clamp(28px,3.6vw,46px);}
 .exp__statrow .l{font-size:clamp(11px,1vw,13px);margin-top:4px;}
 .exp--results{margin-top:clamp(20px,2.6vw,30px);}
-.exp--results .exp__text{grid-column:6 / 13;grid-row:2;}
-.exp--results .exp__media{grid-column:1 / 6;grid-row:2;}
+.exp--results .exp__media{grid-column:1 / 13;grid-row:2;}
+.exp--results .exp__text{grid-column:1 / 13;grid-row:3;margin-top:clamp(16px,2.4vw,28px);}
 .exp--results .exp__full{grid-row:2;margin-top:0;}
 .exp--cont .exp__text,.exp--cont .exp__media{grid-row:1;}  /* continuation block, no title */
 .exp__statrow--tri{grid-template-columns:repeat(3,minmax(0,1fr));}
