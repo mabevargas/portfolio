@@ -105,13 +105,14 @@
 
   // Case pages: total reading time (~200 words/min) from the main body copy.
   // Excludes the optional "full process" accordion so the figure matches the default read.
+  var caseEs=(document.documentElement.lang||'').slice(0,2)==='es';
   var totalMins=0;
   var caseBodies=Array.prototype.slice.call(document.querySelectorAll('.case__body')).filter(function(b){return !b.closest('.accordion');});
   if(caseBodies.length){
     var words=0;
     caseBodies.forEach(function(b){var t=(b.textContent||'').trim();if(t){words+=t.split(/\s+/).length;}});
     totalMins=Math.max(1,Math.round(words/200));
-    Array.prototype.forEach.call(document.querySelectorAll('[data-readtime]'),function(el){el.textContent=totalMins+' min read';});
+    Array.prototype.forEach.call(document.querySelectorAll('[data-readtime]'),function(el){el.textContent=totalMins+(caseEs?' min de lectura':' min read');});
   }
 
   // Case pages (mobile): sticky bar under the nav with the case name + live minutes left.
@@ -142,7 +143,7 @@
         var span=Math.max(1,end-top);
         var frac=Math.min(1,Math.max(0,(window.scrollY+window.innerHeight*0.35-top)/span));
         var left=Math.ceil(totalMins*(1-frac));
-        timeEl.textContent=left>=1?'· '+left+' min left':'';
+        timeEl.textContent=left>=1?'· '+left+(caseEs?' min restantes':' min left'):'';
       };
       var onLeft=function(){if(!ticking){ticking=true;requestAnimationFrame(updateLeft);}};
       window.addEventListener('scroll',onLeft,{passive:true});
