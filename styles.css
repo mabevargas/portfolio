@@ -299,8 +299,8 @@ img{max-width:100%;display:block;}
 .exp__statrow .n{font-size:clamp(28px,3.6vw,46px);}
 .exp__statrow .l{font-size:clamp(11px,1vw,13px);margin-top:4px;}
 .exp--results{margin-top:clamp(20px,2.6vw,30px);}
-.exp--results .exp__media{grid-column:1 / 13;grid-row:2;}
-.exp--results .exp__text{grid-column:1 / 13;grid-row:3;margin-top:clamp(16px,2.4vw,28px);}
+.exp--results .exp__media{grid-column:1 / 7;grid-row:2;}
+.exp--results .exp__text{grid-column:7 / 13;grid-row:2;}
 .exp--results .exp__full{grid-row:2;margin-top:0;}
 .exp--cont .exp__text,.exp--cont .exp__media{grid-row:1;}  /* continuation block, no title */
 .exp__statrow--tri{grid-template-columns:repeat(3,minmax(0,1fr));}
