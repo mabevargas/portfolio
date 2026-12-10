@@ -44,16 +44,17 @@
       <div class="case__stats-row">
         <div class="case__stat"><div class="n">50</div><div class="l">tests shipped</div></div>
         <div class="case__stat"><div class="n">38%</div><div class="l">strict win rate</div></div>
-        <div class="case__stat"><div class="n">60%</div><div class="l">total deployment rate</div></div>
+        <div class="case__stat"><div class="n">60%</div><div class="l">total deployment rate*</div></div>
         <div class="case__stat"><div class="n">4</div><div class="l">markets</div></div>
       </div>
     </div>
   </section>
+  <p class="case__fnote">* Deployment includes flat results rolled out for [reason, e.g. design consistency or no downside]</p>
 
   <main class="wrap case" data-brand="audibene">
     <div class="case__body">
       <h2>A bit of context</h2>
-      <p>audibene's acquisition funnel ran on lead-generation landing pages across several European markets. I worked on the display side, constantly testing these pages to lift conversion and shipping a new experiment roughly every 2–4 weeks.</p>
+      <p>audibene's acquisition funnel ran on lead-generation landing pages across several European markets. I worked on the display side, constantly testing these pages to lift conversion and shipping a new experiment roughly every 2–4 weeks. The two experiments on this page are both from the German market, but the same programme ran in parallel across our other markets too.</p>
       <p>What made it interesting was the audience. Most first-time visitors were older users who didn't know the brand and arrived cold from display ads. My job was to earn enough trust to turn them into a lead, without disturbing the parts of the funnel further down that were already doing their job.</p>
       <p>Three conversion points anchored every decision I made:</p>
       <div class="case__crs">
@@ -63,11 +64,14 @@
       </div>
       <p>My tests impacted <strong>CR1 and CR2</strong> directly, getting users to the questionnaire and turning them into leads. CR3 was owned by the sales team downstream. The discipline of the programme lived in that balance: push CR1 and CR2, but never in a way that lowered the quality of the leads passed to sales. More leads but worse appointments wasn't a win, and we treated it that way.</p>
 
+      <h2>Why these two examples</h2>
+      <p>Out of 50 tests, these two teach the same lesson from opposite ends: one shows what happens when you push people before they trust you, the other what happens when you build that trust first.</p>
+
       <div class="exp">
         <h2 class="exp__title">Experiment 1 | The Core Win</h2>
         <div class="exp__text">
           <p><strong>Hypothesis:</strong> If we bring real-user testimonials, the technology story and visible trust signals together before the questionnaire, first-time visitors will trust the service enough to share their details, lifting lead creation (CR1) and appointment booking (CR2).</p>
-          <p>Earlier tests had shown each of these working on its own: real-user content built rapport with first-time buyers, and the 2-chip technology story set the product apart. My manager proposed combining them on one of our main entry points. We prioritised the changes together, and I designed the final variation: benefit ticks above the fold, a problem/solution block leading to the 2-chip answer, video testimonials, and trust badges from TÜV Süd, Google Reviews, Trustpilot and Bewertet.de. A developer built it, and I set up the test and tracking in Optimizely. It was a deliberate push test: combining proven elements for the biggest lift, rather than isolating one change.</p>
+          <p>Earlier tests had shown each of these working on its own: real-user content built rapport with first-time buyers, and the 2-chip technology story set the product apart. My manager proposed combining them on one of our main entry points. We prioritised the changes together, and <strong>I designed the final variation</strong>: benefit ticks above the fold, a problem/solution block leading to the 2-chip answer, video testimonials, and trust badges from TÜV Süd, Google Reviews, Trustpilot and Bewertet.de. A developer built it, and I set up the test and tracking in Optimizely. It was a deliberate push test: combining proven elements for the biggest lift, rather than isolating one change.</p>
           <p>At the top of the funnel, questionnaire entries dipped slightly (−2% to −4%). But the people who entered were more likely to finish: completion at the personal-data steps, postcode and phone number, rose by 4% to 10%. Lead creation went up 11% (95% significance) and appointment booking 16% (90%), which added up to 29% more appointments per visitor.</p>
         </div>
         <div class="exp__media">
@@ -97,7 +101,7 @@
         <h2 class="exp__title">Experiment 2 | The Pivot</h2>
         <div class="exp__text">
           <p><strong>Hypothesis:</strong> If the entry button matches the article's hook by asking visitors for their age group, the offer will feel tailored to them, bringing more people into the questionnaire and lifting lead creation (CR1).</p>
-          <p>The advertorial targeted German adults over 50, but its main CTA was an old module of health-insurance logos that had little to do with the article. In the first test, run on more than 120,000 visitors, I replaced it with three age options: Under 30 and 30-49 greyed out as "No spots available", and Over 50 highlighted as "Limited spots available".</p>
+          <p>The advertorial targeted German adults over 50, but its main CTA was an old module of health-insurance logos that had little to do with the article. In the first test, I replaced it with three age options: Under 30 and 30-49 greyed out as "No spots available", and Over 50 highlighted as "Limited spots available".</p>
           <p>It failed at the top. Questionnaire entries fell 28% (over 99% significance) and CR1 dropped 14.9%, with most users lost between clicking their age and reaching the next step (−63.4%). But in Domo, appointment booking (CR2) hadn't dropped: fewer leads, but no worse ones. The problem looked like friction at the entry, not the wrong audience, so I iterated.</p>
         </div>
         <div class="exp__media">
@@ -128,7 +132,7 @@
       </div>
 
       <h2>What the programme really shows</h2>
-      <p>Two experiments, one way of working. The first lost on its headline number but handed me the insight that made the second one land. The second delivered a compounding win across CR1, CR2 and appointments, precisely because it used what the failure taught. That loop (form a hypothesis, design it, ship it, read it honestly, do it again, every 2–4 weeks) is the whole thing.</p>
+      <p>Across these two experiments, and the 48 in between, the same thing kept coming back: people commit when they understand and trust what comes next, and hold back when they're pushed. And each time, the first metric on its own would have told the wrong story.</p>
     </div>
 
     <details class="accordion">
@@ -137,18 +141,21 @@
         <span class="plus" aria-hidden="true"></span>
       </summary>
       <div class="accordion__inner case__body">
-        <h3>How I approached each experiment</h3>
-        <p>I started every test from the same five questions, before touching a single pixel: where the traffic was coming from, how much traffic the page got (and so how long I'd need for significance), whether there were channel- or country-specific goals in play, what the ads driving the page actually looked like, and the behavioural context and audience segmentation behind the hypothesis. Answering those first kept me from testing on gut feeling.</p>
-        <h3>Experiment 1: reading it properly</h3>
-        <p>The variation leaned on user-generated content as social proof: view counts, share numbers, a Q&amp;A block with likes, and star-rated reviews, all kept deliberately quiet so they wouldn't disturb CR1 or CR2.</p>
-        <p>When the headline numbers came back negative, the easy read would've been "social proof doesn't work here." The segment data told a different story. On desktop, interactions with the last CTA jumped +52%, and Success Page reachability held roughly flat (−3.5%). That combination is the whole point: the people who actually reached the new elements were converting with higher intent. The elements weren't the problem; where they sat on the page was. Most users never scrolled far enough to meet them.</p>
-        <p>For context, earlier UGC attempts on this template had lost around 20% of CR1. This one lost 9%: same direction, smaller loss, and this time I knew exactly why. That's what turned a negative test into a signal worth building on.</p>
-        <h3>Experiment 2: putting the lesson to work</h3>
-        <p>Everything moved up. The trust and social-proof signals that had been buried went above the fold: USP tick-marks, trust icons under the main image, and reworked header copy that trimmed the logo area to fit more into the first screen. Before/after imagery carried the benefit visually.</p>
-        <p>A mid-test check-in let me watch the trend day by day: right from the start the variation showed +6% CR1 and +8% CR2, CR2 stayed positive throughout on the back of consistently higher reachability, and Mouseflow confirmed engagement, scroll depth and visit time were all up on the variation. Optimizely's significance reading was my barometer for whether I still needed more data.</p>
-        <p>The rollout itself: brief to global marketing, present at the Monday kick-off, then notify the country Slack channels.</p>
-        <h3>What I'd test next</h3>
-        <p>The follow-up was already sitting in the data: push that higher-quality entry-point messaging further, and bring the questionnaire's own copy, loaders and design into the same trust language, all aimed at getting fewer people to drop off on the way to the Success Page.</p>
+        <h3>How I set up a test</h3>
+        <p>Before writing a hypothesis, I answered five questions: where the traffic came from, how much there was (to estimate how long a test needed to run), what each channel and country was aiming for, what the ad had promised, and how the audience behaved. Then I set up tracking for every step of the questionnaire, not just entry and lead creation. That's what made the step-level insights in both experiments possible: without it, the −63.4% drop after the age click and the gains at the postcode and phone steps would have been invisible.</p>
+        <h3>Experiment 1: behind the numbers</h3>
+        <ul>
+          <li><strong>Choosing the success metric.</strong> The test was set up to optimise CR1 × CR2, appointments per visitor, rather than leads alone. A push test that brought in more leads but fewer appointments wouldn't have counted as a win.</li>
+          <li><strong>Why the significance levels differ:</strong> CR2 is measured only on leads, against many more visitors for CR1, so its larger uplift carries less certainty. Appointments per visitor is measured across all visitors again, and that one was significant. My team and I presented the results and recommended a full rollout; the variation went live globally.</li>
+          <li><strong>Net leads.</strong> Net CR1 rose 11.8%. (Leads after removing duplicates and invalid entries.)</li>
+          <li><strong>From design to build.</strong> I designed the variation in Figma and handed it to a developer, then QA'd it on desktop and mobile before launch.</li>
+        </ul>
+        <h3>Experiment 2: behind the numbers</h3>
+        <ul>
+          <li><strong>Two sources, one story.</strong> Optimizely and Domo count differently, so I checked both. CR1 dropped 14.9% vs 13.4% in the first test, and 30.3% vs 25.5% in the second. The size varied; the direction never did.</li>
+          <li><strong>Making the case to iterate.</strong> After the first test, I pulled the downstream data from Domo and built the visuals for the team debrief. Showing that CR2 hadn't dropped is what got the second iteration approved.</li>
+          <li><strong>What I'd do differently.</strong> I wouldn't use artificial scarcity in a health context again. "No spots available" pushed people before giving them a reason to trust us, and both experiments on this page point the same way: trust converts, pressure doesn't.</li>
+        </ul>
       </div>
     </details>
 
