@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>audibene · Programa de experimentación · Mabe Vargas</title>
+  <meta name="description" content="Un programa de testing de CRO de alta velocidad en audibene: hipótesis, diseño de variantes, ejecución y análisis." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a href="index-es.html" class="brand">Mabe</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+    <div class="links">
+      <a href="work-es.html" class="active">Proyectos</a>
+      <a href="about.html">Sobre mí</a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Hablemos">Contacto</a>
+      <div class="lang"><a href="audibene-es.html" aria-current="true">ES</a><span class="sep">|</span><a href="audibene.html">EN</a></div>
+    </div>
+  </nav>
+
+  <div class="case__bar" data-brand="audibene" aria-hidden="true"><span class="case__bar-name">audibene</span><span class="case__bar-time" data-timeleft></span></div>
+
+  <main class="wrap page case" data-brand="audibene">
+    <h1 class="case__title">audibene <span class="case__cs">Caso de estudio</span></h1>
+    <p class="case__readtime case__readtime--top"><span data-readtime>min de lectura</span></p>
+    <div class="case__head">
+      <p class="case__sub">Programa de experimentación</p>
+      <p class="case__kicker">CRO · test A/B · ciclos de 2–4 semanas<span class="case__readtime--inline" aria-hidden="true"><span data-readtime>min de lectura</span></span></p>
+      <div class="case__meta">
+        <span><b>Rol:</b> CRO / Experimentación (hipótesis, diseño, ejecución y análisis)</span>
+        <span><b>Contexto:</b> Equipo interno de display, landing pages de generación de leads</span>
+        <span><b>Herramientas:</b> Optimizely · Mouseflow · Domo · Figma</span>
+        <span><b>Mercados:</b> Alemania</span>
+      </div>
+      <p class="case__quote">Un programa de testing de alta velocidad donde fui dueña del ciclo completo, de la hipótesis al diseño de la variante y a la lectura del resultado. Incluidos los tests que no funcionaron, porque suele ser ahí donde se esconde lo bueno.</p>
+      <div class="case__logo"><img src="assets/audibene-color.png" alt="audibene"></div>
+    </div>
+  </main>
+
+  <section class="case__stats">
+    <div class="case__stats-inner case__stats-inner--labeled">
+      <p class="case__stats-intro">Programa completo de CRO en números (2022–2023)</p>
+      <div class="case__stats-row">
+        <div class="case__stat"><div class="n">50</div><div class="l">tests lanzados</div></div>
+        <div class="case__stat"><div class="n">38%</div><div class="l">tasa de victoria estricta</div></div>
+        <div class="case__stat"><div class="n">60%</div><div class="l">tasa de despliegue total*</div></div>
+        <div class="case__stat"><div class="n">4</div><div class="l">mercados</div></div>
+      </div>
+    </div>
+  </section>
+  <p class="case__fnote">* El despliegue incluye resultados planos desplegados por consistencia de diseño entre mercados.</p>
+
+  <main class="wrap case" data-brand="audibene">
+    <div class="case__body">
+      <h2>Un poco de contexto</h2>
+      <p>El embudo de adquisición de audibene corría sobre landing pages de generación de leads en varios mercados europeos. Yo trabajaba en el lado de display, testeando constantemente esas páginas para subir la conversión y lanzando un experimento nuevo cada 2–4 semanas aproximadamente. Los dos experimentos de esta página son del mercado alemán, pero el mismo programa corría en paralelo en nuestros otros mercados también.</p>
+      <p>Lo interesante era el público. La mayoría de las visitas primerizas eran personas mayores que no conocían la marca y llegaban en frío desde anuncios de display. Mi trabajo era ganar la confianza suficiente para convertirlas en lead, sin perturbar las partes del embudo más abajo que ya estaban haciendo su trabajo.</p>
+      <p>Tres puntos de conversión anclaban cada decisión que tomaba:</p>
+      <div class="case__crs">
+        <div class="cr"><span class="cr__n">CR1</span><span class="cr__l">Tasa de creación de leads</span></div>
+        <div class="cr"><span class="cr__n">CR2</span><span class="cr__l">Tasa de reserva de citas</span></div>
+        <div class="cr"><span class="cr__n">CR3</span><span class="cr__l">Compra de producto</span></div>
+      </div>
+      <p>Mis tests impactaban <strong>CR1 y CR2</strong> directamente, convirtiendo visitas en leads (CR1) y leads en citas reservadas (CR2). CR3 lo gestionaba el equipo de ventas más abajo. La disciplina del programa vivía en ese equilibrio: empujar CR1 y CR2, pero nunca de una forma que bajara la calidad de los leads que pasaban a ventas. Más leads pero peores citas no era una victoria, y lo tratábamos así.</p>
+
+      <h2>Por qué estos dos ejemplos</h2>
+      <p>De 50 tests, estos dos enseñan la misma lección desde extremos opuestos: el primero muestra qué pasa cuando construyes confianza antes de pedir, el segundo qué pasa cuando empujas a la gente antes de que confíe en ti.</p>
+
+      <div class="exp">
+        <h2 class="exp__title">Experimento 1 | La victoria central</h2>
+        <div class="exp__text">
+          <p><strong>Hipótesis:</strong> Si juntamos testimonios de usuarios reales, la historia de la tecnología y señales de confianza visibles antes del cuestionario, las visitas primerizas confiarán lo suficiente en el servicio como para compartir sus datos, subiendo la creación de leads (CR1) y la reserva de citas (CR2).</p>
+          <p>Tests anteriores habían mostrado que cada uno funcionaba por separado: el contenido de usuarios reales generaba cercanía con los compradores primerizos, y la historia de la tecnología de 2 chips diferenciaba el producto. Mi manager propuso combinarlos en uno de nuestros principales puntos de entrada. Priorizamos los cambios juntos, y <strong>yo diseñé la variación final</strong>: ticks de beneficios above the fold, un bloque problema/solución que llevaba a la respuesta de 2 chips, testimonios en video, y sellos de confianza de TÜV Süd, Google Reviews, Trustpilot y Bewertet.de. Un desarrollador la construyó, y yo configuré el test y el tracking en Optimizely. Fue un push test deliberado: combinar elementos ya probados para el mayor impacto, en vez de aislar un solo cambio.</p>
+          <p>En la parte alta del embudo, las entradas al cuestionario bajaron ligeramente (−2% a −4%). Pero las personas que entraban tenían más probabilidad de terminar: la finalización en los pasos de datos personales, código postal y teléfono, subió entre 4% y 10%. La creación de leads subió 11% (95% de significancia) y la reserva de citas 16% (90%), lo que sumó un 29% más de citas por visitante.</p>
+        </div>
+        <div class="exp__media">
+          <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/audibene-exp1-original.png" alt=""></figure>
+          <figure class="shot"><figcaption class="shot__label shot__label--var">Variación</figcaption><img class="shot__img" src="assets/audibene-exp1-variation.png" alt=""></figure>
+        </div>
+        <p class="exp__full">El efecto se trasladó también al call center. La disponibilidad en la primera llamada subió 10.3%, así que los asesores pasaban menos tiempo persiguiendo leads y más tiempo hablando con gente lista para el siguiente paso.</p>
+      </div>
+
+      <div class="exp exp--results">
+        <div class="exp__statrow">
+          <div class="case__stat"><div class="n">+11%</div><div class="l">CR1 · Tasa de creación de leads</div></div>
+          <div class="case__stat"><div class="n">+16%</div><div class="l">CR2 · Tasa de reserva de citas</div></div>
+          <div class="case__stat"><div class="n">+29%</div><div class="l">Citas por visitante</div></div>
+          <div class="case__stat"><div class="n">+10.3%</div><div class="l">Disponibilidad en primera llamada</div></div>
+        </div>
+        <div class="exp__media exp__media--single">
+          <figure class="shot"><img class="shot__img" src="assets/audibene-exp1-graph.png" alt="Resultados por métrica de conversión"></figure>
+        </div>
+        <div class="exp__text">
+          <p><strong>Lo que mostró:</strong> la gente comparte sus datos personales con más facilidad una vez que ha visto pruebas de otras personas como ellos. Unos pocos clics menos arriba fue el precio de mejores resultados en todo lo de abajo. Y como cambiaron cuatro elementos a la vez, no puedo decir cuál pesó más. Ese fue el trade-off que elegimos, y el siguiente paso natural habría sido quitar un elemento cada vez.</p>
+        </div>
+      </div>
+
+      <div class="exp">
+        <h2 class="exp__title">Experimento 2 | El giro</h2>
+        <div class="exp__text">
+          <p><strong>Hipótesis:</strong> Si el botón de entrada conecta con el gancho del artículo preguntando a las visitas por su grupo de edad, la oferta se sentirá hecha a su medida, trayendo a más gente al cuestionario y subiendo la creación de leads (CR1).</p>
+          <p>El advertorial se dirigía a adultos alemanes mayores de 50, pero su CTA principal era un módulo viejo de logos de seguros de salud que tenía poco que ver con el artículo. En el primer test, lo reemplacé por tres opciones de edad: Menos de 30 y 30-49 en gris como "No hay plazas disponibles", y Más de 50 destacado como "Plazas limitadas disponibles".</p>
+          <p>Falló arriba. Las entradas al cuestionario cayeron 28% (más de 99% de significancia) y CR1 bajó 14.9%, perdiendo a la mayoría de los usuarios entre el clic en su edad y el siguiente paso (−63.4%). Pero en Domo, la reserva de citas (CR2) no había bajado: menos leads, pero no peores. El problema parecía fricción en la entrada, no el público equivocado, así que iteré.</p>
+        </div>
+        <div class="exp__media">
+          <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/audibene-exp2-original.png" alt=""></figure>
+          <figure class="shot"><figcaption class="shot__label shot__label--var">Variación</figcaption><img class="shot__img" src="assets/audibene-exp2-variation.png" alt=""></figure>
+        </div>
+      </div>
+
+      <div class="exp exp--media-left exp--cont">
+        <div class="exp__text">
+          <p>En el segundo test simplifiqué la elección a Menos de 50 y 50 o más, añadí pantallas de carga para generar curiosidad antes de mostrar la disponibilidad, y añadí líneas cortas de microcopy dentro del cuestionario explicando por qué se hacía cada pregunta y de qué iría la llamada.</p>
+          <p>El problema de entrada empeoró: CR1 cayó 30.3% (92% de significancia) y las entradas 41.8%. Pedir la edad antes de dar una razón genera fricción, sin importar cómo se plantee la elección. Retiramos el CTA con barrera de edad.</p>
+          <p>Pero una métrica se movió en sentido contrario. La disponibilidad en la primera llamada subió 20.4%, una señal direccional más que un resultado significativo, pero demasiado grande como para ignorarla. Había dos razones plausibles, y el test no podía separarlas: la barrera de edad pudo haber filtrado a gente más motivada, o el microcopy pudo haberlos preparado para la llamada. Propuse testear el microcopy por sí solo para averiguarlo. Ese test nunca se corrió, pero el razonamiento detrás sí.</p>
+        </div>
+        <div class="exp__media">
+          <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/audibene-exp2b-original.png" alt=""></figure>
+          <figure class="shot"><figcaption class="shot__label shot__label--var">Variación</figcaption><img class="shot__img" src="assets/audibene-exp2b-variation.png" alt=""></figure>
+        </div>
+      </div>
+
+      <div class="exp exp--results">
+        <div class="exp__statrow exp__statrow--tri">
+          <div class="case__stat"><div class="n">−14.9% → −30.3%</div><div class="l">CR1</div></div>
+          <div class="case__stat"><div class="n">−28% → −41.8%</div><div class="l">Entradas al cuestionario</div></div>
+          <div class="case__stat"><div class="n">+20.4%</div><div class="l">Disponibilidad en primera llamada</div></div>
+        </div>
+        <p class="exp__full"><strong>Lo que mostró:</strong> pedir algo personal antes de dar una razón cuesta entradas. Un test perdedor no siempre es un callejón sin salida: leer el embudo completo es lo que justificó la segunda iteración y sacó a la luz la señal de disponibilidad. Y los cambios agrupados esconden sus causas, por eso ahora elijo de forma deliberada: aislar cuando necesito aprender, agrupar cuando necesito impacto.</p>
+      </div>
+
+      <h2>Lo que el programa realmente muestra</h2>
+      <p>A lo largo de estos dos experimentos, y los 48 del medio, lo mismo volvía una y otra vez: la gente se compromete cuando entiende y confía en lo que viene después, y se frena cuando la empujan. Y cada vez, la primera métrica por sí sola habría contado la historia equivocada.</p>
+    </div>
+
+    <details class="accordion">
+      <summary class="accordion__summary">
+        <span class="accordion__head"><span class="accordion__title">¿Con curiosidad por el proceso completo?</span><span class="accordion__sub">Despliega para leer el detrás de escena</span></span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="accordion__inner case__body">
+        <h3>Cómo preparaba un test</h3>
+        <p>Antes de escribir una hipótesis, respondía cinco preguntas: de dónde venía el tráfico, cuánto había (para estimar cuánto tenía que correr un test), qué buscaba cada canal y país, qué había prometido el anuncio, y cómo se comportaba el público. Luego configuraba el tracking para cada paso del cuestionario, no solo la entrada y la creación de leads. Eso es lo que hizo posibles los insights a nivel de paso en ambos experimentos: sin eso, la caída de −63.4% tras el clic de edad y las mejoras en los pasos de código postal y teléfono habrían sido invisibles.</p>
+        <p>Tomaba las decisiones de despliegue sobre métricas primarias que alcanzaban significancia. Las métricas secundarias, como la disponibilidad del call center, las trataba como señales direccionales: no una prueba, sino el punto de partida para la siguiente hipótesis.</p>
+        <h3>Experimento 1: detrás de los números</h3>
+        <ul>
+          <li><strong>Elegir la métrica de éxito.</strong> El test se configuró para optimizar CR1 × CR2, citas por visitante, en vez de solo leads. Un push test que trajera más leads pero menos citas no habría contado como victoria.</li>
+          <li><strong>Por qué difieren los niveles de significancia:</strong> CR2 se mide solo sobre leads, frente a muchas más visitas para CR1, así que su subida mayor conlleva menos certeza. Las citas por visitante, medidas sobre todas las visitas, alcanzaron 90% de significancia, y esa fue la métrica en la que se apoyó la decisión de despliegue. Mi equipo y yo presentamos los resultados y recomendamos un despliegue completo; la variación salió en vivo a nivel global.</li>
+          <li><strong>A quién atrajo.</strong> La variación no solo convirtió a más gente; cambió quién convertía. El peso de las oportunidades en edad de trabajar, empleados y autónomos, subió de alrededor del 15% al 26%. Mi lectura: el diseño invisible y la historia de 2 chips atrajeron a gente que todavía trabaja y a la que le importa cómo se ve un audífono.</li>
+          <li><strong>Del diseño a la construcción.</strong> Diseñé la variación en Figma y se la pasé a un desarrollador, luego hice QA en desktop y mobile antes del lanzamiento.</li>
+        </ul>
+        <h3>Experimento 2: detrás de los números</h3>
+        <ul>
+          <li><strong>Dos fuentes, una historia.</strong> Optimizely y Domo cuentan de forma distinta, así que revisé ambos. CR1 cayó 14.9% vs 13.4% en el primer test, y 30.3% vs 25.5% en el segundo. El tamaño variaba; la dirección nunca.</li>
+          <li><strong>Defender la iteración.</strong> Tras el primer test, saqué los datos de más abajo del embudo en Domo y armé los visuales para el debrief del equipo. Mostrar que CR2 no había bajado es lo que consiguió que aprobaran la segunda iteración.</li>
+          <li><strong>Qué haría diferente.</strong> No volvería a usar escasez artificial en un contexto de salud. "No hay plazas disponibles" empujaba a la gente antes de darle una razón para confiar en nosotros, y ambos experimentos de esta página apuntan a lo mismo: la confianza convierte, la presión no.</li>
+        </ul>
+      </div>
+    </details>
+
+    <a class="next-case" href="konica-minolta.html" style="background:var(--konica)">
+      <span><span class="nc-label">Siguiente caso</span><span class="nc-title">Rediseño de homepage orientado a conversión →</span></span>
+      <img src="assets/konica-white.png" alt="Konica Minolta">
+    </a>
+  </main>
+
+  <footer class="connect" id="connect">
+    <div class="hand">¡Hablemos!</div>
+    <p>Escríbeme para oportunidades o solo para saludar :)</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/mbvargasr" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05C20.4 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21H9z"/></svg></a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Hablemos" aria-label="Correo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
