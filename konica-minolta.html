@@ -47,44 +47,53 @@
   <main class="wrap case" data-brand="konica">
     <div class="case__body">
       <h2>A bit of context</h2>
-      <p>This was a redesign of Konica Minolta Sensing's US homepage, done at adm Indicia. The brand had plenty to offer, but the homepage wasn't turning visitors into leads - and the behavioural data showed exactly why.</p>
+      <p>Konica Minolta Sensing sells measuring instruments to industries like automotive, food and plastics. In B2B, the homepage's job isn't to sell; it's to turn interest into a conversation, and for Konica Minolta that conversation starts with a quote request. The brand had plenty to offer, but the homepage wasn't turning visitors into leads.</p>
+      <p>Our team ran a full conversion audit across four page types (homepage, product listing, product page and the quote form), combining web analytics, SEO, paid media and behavioural data. My part was the heuristic and friction analysis, the behavioural data in Crazy Egg, and the redesign.</p>
 
-      <h2>What the data told me</h2>
-      <p>I ran a behavioural audit in CrazyEgg - heatmaps, confetti and overlay reports - and the picture was clear:</p>
+      <h2>What the behavioural data told me</h2>
+      <p>We ran a behavioural audit in Crazy Egg, using heatmaps, confetti and overlay reports, and the picture was clear:</p>
       <ul>
-        <li>The homepage had <strong>no "request" action above the fold at all.</strong> The only form button lived in the footer, and just ~30% of users ever scrolled far enough to reach it - more than <strong>70% never saw it.</strong></li>
-        <li>The most-clicked elements were the navbar, search bar and carousel - and "Contact Us" (16.2%) was the single most-clicked navigation option, a sign people wanted to get in touch but had no obvious path to do it.</li>
-        <li>Confetti showed rage clicks in the navbar dropdowns and across the product section, where users expected whole cards to be clickable and got nothing back. 58% of clicks came from returning users - people coming back repeatedly, which read as "they're not finding what they need the first time."</li>
+        <li>There was no way to request a quote above the fold. The only form button lived in the footer, and only around 30% of visitors scrolled far enough to see it.</li>
+        <li>People were looking for a way in. "Contact Us" was the most-clicked navigation option (16.2%), while the "Learn more" CTAs got 1-2% of clicks.</li>
+        <li>The page didn't respond where people expected it to. Confetti showed rage clicks on the navbar dropdowns and across the product section, where users expected whole cards to be clickable and nothing happened.</li>
       </ul>
-      <p>The diagnosis wrote itself: people were trying to convert, but the page gave them nowhere to do it until they'd scrolled past everything.</p>
+      <p>High intent, no outlet: people wanted to get in touch, and the page made them hunt for the way to do it.</p>
 
-      <h2>What I did</h2>
-      <p>I ran the page through my own heuristic and friction framework to prioritise what to fix, then redesigned around the core problem: I brought a clear "Request a quote" CTA above the fold, surfaced the product-industry sections more legibly, and tightened the visual hierarchy so the path to conversion was visible from the first screen.</p>
-      <div class="two-up"><div class="imgph">Original homepage - screenshot</div><div class="imgph">Redesigned - "Request a quote" above the fold</div></div>
+      <h2>What the heuristic evaluation added</h2>
+      <p>I scored the homepage against seven heuristics and three types of friction, rating each issue on Nielsen's 0–4 severity scale. Higher scores mean more severe problems, and anything above 75% was a priority to fix. Relevance (86.1%) and trust (75%) crossed that line, with convenience (72.2%) and orientation (70%) close behind. Cognitive friction scored highest of all (89.3%): the value proposition wasn't visible, an auto-advancing carousel moved too fast to read, and nothing guided visitors towards a quote.</p>
+
+      <div class="exp exp--media-left exp--cont">
+        <div class="exp__media exp__media--single">
+          <figure class="shot"><img class="shot__img" src="assets/konica-heuristics.png" alt="Heuristic and friction severity scores"></figure>
+        </div>
+        <div class="exp__text">
+          <p>The data and the heuristics pointed the same way. The problem wasn't one broken element; the page never guided anyone towards the one action that mattered.</p>
+        </div>
+      </div>
+
+      <h2>Hypothesis</h2>
+      <p>If the quote request is visible from the first screen, and the page guides visitors towards it instead of away from it, the people who already want to get in touch will find it, and form completion will rise.</p>
+
+      <h2>What I designed</h2>
+      <div class="exp exp--cont">
+        <div class="exp__text">
+          <ul>
+            <li>A "Request a quote" CTA above the fold, so the main action was visible the moment the page loaded.</li>
+            <li>A headline built around a clearer value proposition, since the original imagery didn't communicate benefits or USPs.</li>
+            <li>Industry sections that are readable and fully clickable, to remove the rage clicks.</li>
+            <li>A tighter visual hierarchy, so the path to conversion was obvious from the first screen.</li>
+          </ul>
+        </div>
+        <div class="exp__media">
+          <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/konica-original.png" alt=""></figure>
+          <figure class="shot"><figcaption class="shot__label shot__label--var">Redesign</figcaption><img class="shot__img" src="assets/konica-redesign.png" alt=""></figure>
+        </div>
+      </div>
 
       <h2>The result</h2>
-      <p>Surfacing the quote CTA above the fold lifted form completion by <strong>+20%.</strong></p>
+      <p>I set up the test in AB Tasty, and my manager monitored it. The page had low traffic, so reaching 95% significance would have taken months; we agreed to accept a lower confidence threshold to get a read within about six weeks. My manager reported a 20% lift in form completion, the test's main KPI. By then the client had moved our focus to other priorities, so I wasn't involved in the final analysis.</p>
+      <p>Because the redesign changed more than the CTA, I can't credit the lift to it alone. But it's the change that tackled the biggest leak: 70% of visitors had never reached the only form on the page.</p>
     </div>
-
-    <details class="accordion">
-      <summary class="accordion__summary">
-        <span class="accordion__head"><span class="accordion__title">Curious about the full process?</span><span class="accordion__sub">Expand to read the behind the scenes</span></span>
-        <span class="plus" aria-hidden="true"></span>
-      </summary>
-      <div class="accordion__inner case__body">
-        <h3>My framework: heuristic + friction analysis</h3>
-        <p>Before designing anything, I scored the homepage against two lenses I use together - a structure I built in Figma that combines heuristic evaluation with qualitative friction analysis in a single workflow.</p>
-        <p>The <strong>heuristic evaluation</strong> rated the page across seven dimensions, each with a priority band (fix now / low priority / leave). The homepage scored worst on <em>relevance</em> (the auto-advancing carousel moved too fast to read, and the above-the-fold images didn't communicate benefits or USPs), <em>trust</em> (no credibility indicators or social proof) and <em>orientation</em> (no clear guidance, products hard to compare).</p>
-        <p>The <strong>friction evaluation</strong> broke it into interaction, cognitive and emotional friction. Cognitive friction scored highest: the value proposition wasn't surfaced, and the lack of guidance was actively blocking people from completing a purchase. Together those two views told me the problem wasn't one broken element - it was that the page never guided anyone toward the one action that mattered.</p>
-        <h3>Reading the behavioural data in detail</h3>
-        <p>The CrazyEgg reports backed this up from every angle. The heatmap showed attention concentrated at the top, dropping off a cliff before the footer. The overlay quantified each element: Contact Us at 16.2%, Service nav at 9.5%, the search bar at 7.8%, and the "Learn more" CTAs languishing at 1–2%. Put together: high intent, no outlet. People wanted to act and the page made them hunt for the way to do it.</p>
-        <h3>Designing against it</h3>
-        <p>The redesign kept what the data said was working and fixed what it said was broken. The headline reworked around a clearer value proposition, the industry sections made legible and genuinely clickable to kill the rage clicks, and - the core move - a "Request a quote" CTA brought above the fold so the primary conversion action was visible the moment the page loaded, instead of buried in the footer where 70% of people never reached. That single change - meeting the intent the data had already revealed - is what drove the +20% lift in form completion.</p>
-        <h3>Also: the product page (PDP)</h3>
-        <p>I ran the same behavioural audit on the CR-410 product page. The data showed a page people barely explored - only 3% reached the bottom, nearly half dropped off between the two main CTAs, and over a quarter of all clicks were dead clicks, with CrazyEgg flagging the frustration level as poor. Reading that alongside my heuristic and friction scoring, I designed a conversion-focused variant that pulled the primary CTAs above the fold, broke the wall of text into scannable sections, and gave the page a clear visual path. <em>(Shown here as a design proposal.)</em></p>
-        <div class="two-up"><div class="imgph">PDP original - screenshot</div><div class="imgph">PDP redesign proposal</div></div>
-      </div>
-    </details>
 
     <a class="next-case" href="la-sirena.html" style="background:var(--lasirena)">
       <span><span class="nc-label">Next case study</span><span class="nc-title">E-commerce conversion redesign →</span></span>
