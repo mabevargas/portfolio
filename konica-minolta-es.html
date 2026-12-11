@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Konica Minolta · Rediseño de homepage orientado a conversión · Mabe Vargas</title>
+  <meta name="description" content="Un rediseño de homepage basado en datos de comportamiento para Konica Minolta Sensing que subió la finalización de formularios un 20%." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <a href="index-es.html" class="brand">Mabe</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-expanded="false"><span></span><span></span></button>
+    <div class="links">
+      <a href="work-es.html" class="active">Proyectos</a>
+      <a href="about.html">Sobre mí</a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Hablemos">Contacto</a>
+      <div class="lang"><a href="konica-minolta-es.html" aria-current="true">ES</a><span class="sep">|</span><a href="konica-minolta.html">EN</a></div>
+    </div>
+  </nav>
+
+  <div class="case__bar" data-brand="konica" aria-hidden="true"><span class="case__bar-name">Konica Minolta</span><span class="case__bar-time" data-timeleft></span></div>
+
+  <main class="wrap page case" data-brand="konica">
+    <h1 class="case__title">Konica Minolta <span class="case__cs">Caso de estudio</span></h1>
+    <p class="case__readtime case__readtime--top"><span data-readtime>min de lectura</span></p>
+    <div class="case__head">
+      <p class="case__sub">Rediseño de homepage orientado a conversión</p>
+      <p class="case__kicker">CRO · auditoría de comportamiento · marco heurístico<span class="case__readtime--inline" aria-hidden="true"><span data-readtime>min de lectura</span></span></p>
+      <div class="case__meta">
+        <span><b>Rol:</b> Análisis heurístico y de fricción, análisis de comportamiento y diseño · auditoría de equipo</span>
+        <span><b>Contexto:</b> CRO + diseño + auditoría de comportamiento · agencia</span>
+        <span><b>Herramientas:</b> AB Tasty · Crazy Egg · Figma</span>
+        <span><b>Mercado:</b> Estados Unidos</span>
+      </div>
+      <p class="case__quote">Una homepage B2B donde la acción principal de conversión vivía en el footer, y casi nadie llegaba hasta ahí. Usé datos de comportamiento para encontrar la fuga y rediseñé alrededor de ella.</p>
+      <div class="case__logo"><img src="assets/konica-color.png" alt="Konica Minolta"></div>
+    </div>
+  </main>
+
+  <section class="case__stats">
+    <div class="case__stats-inner">
+      <div class="case__stat"><div class="n">+20%</div><div class="l">finalización de formularios · rediseño de homepage, test A/B</div></div>
+    </div>
+  </section>
+
+  <main class="wrap case" data-brand="konica">
+    <div class="case__body">
+      <h2>Un poco de contexto</h2>
+      <p>Konica Minolta Sensing vende instrumentos de medición a industrias como automoción, alimentación y plásticos. En B2B, el trabajo de la homepage no es vender; es convertir el interés en una conversación, y para Konica Minolta esa conversación empieza con una solicitud de presupuesto. La marca tenía mucho que ofrecer, pero la homepage no estaba convirtiendo visitas en leads.</p>
+      <p>Nuestro equipo hizo una auditoría de conversión completa sobre cuatro tipos de página (homepage, listado de productos, página de producto y el formulario de presupuesto), combinando analítica web, SEO, medios pagados y datos de comportamiento. Mi parte fue el análisis heurístico y de fricción, los datos de comportamiento en Crazy Egg, y el rediseño.</p>
+
+      <h2>Por qué la homepage</h2>
+      <p>El chequeo de salud analítico mostró una homepage que estaba perdiendo su rol. Su cuota de tráfico del sitio se había reducido a la mitad de un año a otro, y su cuota de solicitudes de presupuesto había caído del 27% al 7%. El desktop concentraba la mayor parte del negocio, el 70% de las sesiones y el 93% de las conversiones, así que ahí fue donde nos enfocamos.</p>
+
+      <h2>Lo que me dijeron los datos de comportamiento</h2>
+      <div class="exp exp--cont exp--split">
+        <div class="exp__text">
+          <p style="margin-top:0">Analicé la homepage en Crazy Egg, usando heatmaps, confetti y reportes de overlay, y el panorama era claro:</p>
+          <ul>
+            <li>No había forma de solicitar un presupuesto above the fold. El único botón de formulario vivía en el footer, y solo alrededor del 30% de las visitas bajaba lo suficiente para verlo.</li>
+            <li>La gente buscaba una vía de entrada. "Contact Us" era la opción de navegación más clicada (16.2%), mientras que los CTAs de "Learn more" recibían entre 1% y 2% de los clics.</li>
+            <li>La página no respondía donde la gente esperaba. El confetti mostró rage clicks en los desplegables de la navbar y en toda la sección de productos, donde los usuarios esperaban que las tarjetas completas fueran clicables y no pasaba nada.</li>
+          </ul>
+          <p>Alta intención, sin salida: la gente quería ponerse en contacto, y la página los obligaba a buscar cómo hacerlo.</p>
+        </div>
+        <div class="exp__media exp__media--single">
+          <figure class="shot shot--cap"><img class="shot__img" src="assets/konica-crazyegg.png" alt="Reporte de comportamiento de Crazy Egg de la homepage"></figure>
+        </div>
+      </div>
+
+      <h2>Lo que añadió la evaluación heurística</h2>
+      <div class="exp exp--half">
+        <div class="exp__text">
+          <p style="margin-top:0">Puntué la homepage contra siete heurísticas y tres tipos de fricción, calificando cada problema en la escala de severidad de 0–4 de Nielsen. Puntuaciones más altas significan problemas más graves, y cualquier cosa por encima del 75% era prioridad de arreglo. Relevancia (86.1%) y confianza (75%) cruzaron esa línea, con conveniencia (72.2%) y orientación (70%) justo detrás. La fricción cognitiva fue la más alta de todas (89.3%): la propuesta de valor no era visible, un carrusel de avance automático se movía demasiado rápido para leerlo, y nada guiaba a las visitas hacia un presupuesto.</p>
+          <p>Los datos y las heurísticas apuntaban en la misma dirección. El problema no era un elemento roto; la página nunca guiaba a nadie hacia la única acción que importaba.</p>
+        </div>
+        <div class="exp__media exp__media--single">
+          <figure class="shot"><img class="shot__img" src="assets/konica-heuristics-es.png" alt="Puntuaciones de severidad heurística y de fricción"></figure>
+        </div>
+      </div>
+
+      <h2>Hipótesis</h2>
+      <p>Si la solicitud de presupuesto es visible desde la primera pantalla, y la página guía a las visitas hacia ella en vez de alejarlas, las personas que ya quieren ponerse en contacto la encontrarán, y la finalización de formularios subirá.</p>
+
+      <h2>Lo que diseñé</h2>
+      <div class="exp exp--cont">
+        <div class="exp__text">
+          <ul>
+            <li>Un CTA de "Request a quote" above the fold, para que la acción principal fuera visible en cuanto cargaba la página.</li>
+            <li>Un titular construido alrededor de una propuesta de valor más clara, ya que las imágenes originales no comunicaban beneficios ni USPs.</li>
+            <li>Secciones de industria legibles y totalmente clicables, para eliminar los rage clicks.</li>
+            <li>Una jerarquía visual más ajustada, para que el camino a la conversión fuera obvio desde la primera pantalla.</li>
+          </ul>
+        </div>
+        <div class="exp__media">
+          <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/konica-original.png" alt=""></figure>
+          <figure class="shot"><figcaption class="shot__label shot__label--var">Rediseño</figcaption><img class="shot__img" src="assets/konica-redesign.png" alt=""></figure>
+        </div>
+      </div>
+
+      <h2>El resultado</h2>
+      <p>Configuré el test en AB Tasty, y mi manager lo monitoreó. La página tenía poco tráfico, así que alcanzar un 95% de significancia habría tomado meses; acordamos aceptar un umbral de confianza más bajo para tener una lectura en unas seis semanas. Mi manager reportó una subida del 20% en la finalización de formularios, el KPI principal del test. Para entonces el cliente había movido nuestro foco a otras prioridades, así que no participé en el análisis final.</p>
+      <p>Como el rediseño cambió más que el CTA, no puedo atribuirle la subida solo a él. Pero es el cambio que atacó la mayor fuga: el 70% de las visitas nunca había llegado al único formulario de la página.</p>
+
+      <h2>Lo que mostró</h2>
+      <p>Cada capa de la auditoría respondía una pregunta distinta. La analítica mostró dónde el sitio perdía conversiones, los datos de comportamiento mostraron qué intentaba hacer la gente, y las heurísticas explicaron por qué la página no se lo permitía. El rediseño no creó la intención; le dio un lugar a donde ir.</p>
+    </div>
+
+    <details class="accordion">
+      <summary class="accordion__summary">
+        <span class="accordion__head"><span class="accordion__title">¿Con curiosidad por el proceso completo?</span><span class="accordion__sub">Despliega para leer el detrás de escena</span></span>
+        <span class="plus" aria-hidden="true"></span>
+      </summary>
+      <div class="accordion__inner case__body">
+        <h3>Cómo funcionó la puntuación</h3>
+        <p>Cada heurística era un checklist de preguntas (para orientación, por ejemplo: "¿Hay un CTA principal claro y visible?"), y cada respuesta se calificaba de 0, sin problema, a 4, una catástrofe de usabilidad. Puntué los cuatro tipos de página de la misma forma: en promedio, el formulario de presupuesto (76.7%) y la página de producto (72.7%) tenían problemas más graves que la homepage (68.2%). Pero la homepage era donde más intención se perdía, antes de que las visitas llegaran siquiera a esas páginas, así que fue la primera.</p>
+        <h3>Leyendo los clics en detalle</h3>
+        <p>"Contact Us" recibía el 16.2% de los clics en la navegación pero solo el 1.3% en el footer, donde estaba el botón del formulario. La barra de búsqueda (7.8%) y los menús de Services (9.5%) y Products (7.3%) estaban entre los elementos más usados: las visitas llegaban sabiendo más o menos lo que querían, y usaban la navegación para buscarlo porque la página en sí no las llevaba ahí.</p>
+        <h3>Dos herramientas, un matiz</h3>
+        <p>Crazy Egg mostró que el 58% de los clics de la homepage venían de visitas recurrentes, mientras que la analítica mostró que las visitas recurrentes eran solo el 2% de los usuarios. Juntos, eso significa que un grupo pequeño de visitas recurrentes, probablemente clientes existentes o compradores en una evaluación B2B larga, hacía la mayoría de los clics. Fue un buen recordatorio de leer cada herramienta a la luz de la otra antes de sacar conclusiones.</p>
+        <h3>Más allá de la homepage: una propuesta de página de producto</h3>
+        <p>Hice la misma auditoría en la página de producto del CR-410. Solo el 3% de las visitas llegaba al final, casi la mitad abandonaba entre los dos CTAs principales, y más de un cuarto de todos los clics eran clics muertos. Diseñé una variante que subía los CTAs principales above the fold, rompía el muro de texto en secciones escaneables y le daba a la página un camino visual claro. Mostrada aquí como propuesta de diseño; no se testeó.</p>
+        <div class="exp__media">
+          <figure class="shot"><figcaption class="shot__label shot__label--orig">Original</figcaption><img class="shot__img" src="assets/konica-pdp-original.png" alt=""></figure>
+          <figure class="shot"><figcaption class="shot__label shot__label--var">Propuesta</figcaption><img class="shot__img" src="assets/konica-pdp-proposal.png" alt=""></figure>
+        </div>
+      </div>
+    </details>
+
+    <a class="next-case" href="la-sirena.html" style="background:var(--lasirena)">
+      <span><span class="nc-label">Siguiente caso</span><span class="nc-title">Rediseño de conversión e-commerce →</span></span>
+      <img src="assets/lasirena-white.png" alt="la Sirena">
+    </a>
+  </main>
+
+  <footer class="connect" id="connect">
+    <div class="hand">¡Hablemos!</div>
+    <p>Escríbeme para oportunidades o solo para saludar :)</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/mbvargasr" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.82-2.05 3.75-2.05C20.4 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21H9z"/></svg></a>
+      <a href="mailto:mbvargasr@gmail.com?subject=Hablemos" aria-label="Correo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
