@@ -248,6 +248,7 @@ img{max-width:100%;display:block;}
 .case[data-brand="lasirena"]{--accent:var(--lasirena);}
 .case[data-brand="sharify"]{--accent:var(--sharify);}
 .case__title{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(44px,7vw,88px);line-height:1;margin:0 0 clamp(12px,2vw,18px);}
+.case__cs{display:none;}   /* "Case Study" label removed from the title on all sizes */
 .case__readtime{font-family:"Inter",sans-serif;font-size:clamp(12px,1.2vw,14px);color:#8a8a92;letter-spacing:.02em;margin:0 0 clamp(16px,2.6vw,26px);}
 /* desktop: drop the standalone readtime row and show it inline on the kicker line instead */
 .case__readtime--top{display:none;}
@@ -379,7 +380,6 @@ img{max-width:100%;display:block;}
   .case__head{display:flex;flex-direction:column;}  /* stack; grid-areas are ignored */
   .case__readtime--top{display:block;}   /* mobile: keep the readtime under the title */
   .case__readtime--inline{display:none;}
-  .case__cs{display:none;}            /* no "Case Study" in the title on mobile */
   .case__logo{display:none;}          /* logo is a desktop-only element */
   .case__sub{order:1;}
   .case__kicker{order:2;}
