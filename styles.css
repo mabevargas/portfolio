@@ -321,6 +321,11 @@ img{max-width:100%;display:block;}
 .shot__label--orig{background:#b7b7bf;}
 .shot__label--var{background:var(--accent);}
 .shot__img{display:block;width:100%;height:auto;background:#ededed;}   /* full screenshot, not cropped */
+/* tall screenshot beside text: match the text column's height exactly (crop from the top) */
+.exp--split{align-items:stretch;}
+.exp--split .exp__media{display:block;}
+.exp--split .shot--cap{position:relative;height:100%;overflow:hidden;}
+.exp--split .shot--cap .shot__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;}
 /* accordion */
 /* filled brand bar, white text; + morphs to − (same motion as before) */
 .accordion{border:1.5px solid var(--accent);border-radius:14px;margin:clamp(26px,4vw,40px) 0;overflow:hidden;max-width:none;background:#fff;}
@@ -396,6 +401,8 @@ img{max-width:100%;display:block;}
   .exp__title,.exp__full,.exp__statrow,.exp__text,.exp__media,.exp--media-left .exp__text,.exp--media-left .exp__media,.exp--results .exp__text,.exp--results .exp__media,.exp--cont .exp__text,.exp--cont .exp__media,.exp--split .exp__text,.exp--split .exp__media,.exp--half .exp__text,.exp--half .exp__media{grid-column:auto;grid-row:auto;}
   .exp__statrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(14px,6vw,34px);}
   .exp__statrow--tri{grid-template-columns:1fr;}
+  .exp--split .shot--cap{position:static;height:auto;}   /* stacked on mobile: show the whole screenshot */
+  .exp--split .shot--cap .shot__img{position:static;height:auto;object-fit:fill;}
   .exp__media{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;}   /* Original + Variation side by side */
   .next-case .nc-title{display:none;}            /* mobile: just the label + logo, no arrow */
 }
