@@ -85,6 +85,7 @@ img{max-width:100%;display:block;}
 @media (hover:hover){.stat:hover .stat__arrow{transform:translateX(3px);}}
 .stat .num{font-family:"Hand","HandFb",cursive;font-weight:700;font-size:clamp(38px,5.6vw,70px);line-height:1;white-space:nowrap;}
 .stat .num .strike{text-decoration:line-through;text-decoration-thickness:3px;opacity:.7;margin-right:8px;}
+.case__stat .n .strike{text-decoration:line-through;text-decoration-thickness:3px;opacity:.6;margin-right:8px;}
 .stat .label{font-family:"Archivo",sans-serif;font-weight:700;font-size:clamp(14px,1.5vw,17px);margin-top:6px;}
 .stat .client{font-family:"Inter",sans-serif;font-size:14px;color:#8a8a92;margin-top:2px;}
 
