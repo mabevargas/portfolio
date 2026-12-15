@@ -280,7 +280,7 @@ img{max-width:100%;display:block;}
 .persona{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(28px,5vw,64px);align-items:start;margin-top:clamp(34px,5vw,52px);}
 .persona__text>h2:first-child{margin-top:0;}
 .persona__card{margin:0;position:sticky;top:30px;}
-.persona__card img{display:block;height:auto;width:clamp(240px,25vw,290px);border:1px solid #ececf0;border-radius:6px;}
+.persona__card img{display:block;height:auto;width:clamp(240px,25vw,290px);border-radius:6px;}
 @media(max-width:860px){
   .persona{grid-template-columns:1fr;gap:clamp(16px,5vw,24px);margin-top:clamp(28px,6vw,40px);}
   .persona__card{position:static;}
